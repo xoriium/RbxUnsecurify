@@ -70,10 +70,12 @@ runs.
 - `[MEM]` lines report working set / peak working set / pagefile / peak
   pagefile / private bytes at phase boundaries; `[snap-top]` lists the largest
   snapshot regions.
-- Measured on `newver_mem6` (6 workers, `KESTREL_AFFINITY_MASK=0x3f`,
-  `KESTREL_WS_MB=8192`): elapsed 227 s, peak working set 7,652 MB, peak
-  pagefile/private 8,051 MB, image SHA unchanged
-  (`9FC502985D9BFD2B8A04AD61F6F4E60474A5810BBC9E870E73C9D91911644505`).
+- Measured on `probe10` (6 workers, `KESTREL_AFFINITY_MASK=0x3f`,
+  `KESTREL_WS_MB=8192`): elapsed 158.8 s, peak working set 6,189 MB, peak
+  pagefile/private 8,082 MB, byte-exact output SHA
+  (`4B11406AF1918F582F95C7567EE537C13C0E19E20703FE9946A001B4CCDA3191`).
+  (Earlier `newver_mem6` pre-normalizer run: 227 s, peak working set 7,652 MB,
+  peak pagefile 8,051 MB.)
 - `KESTREL_WORKERS=<n>` still overrides the worker count if enough RAM exists;
   output is identical because work is statically partitioned.
 
@@ -87,7 +89,9 @@ runs.
 - The admitted unpaired-RIP baseline (`out/night/rip_admitted_baseline.json`) is
   strict per-ref-SHA: a new client is unaudited until acknowledged with
   `--ack-admitted-increase "<reason>"`, and entries never inherit across ref
-  hashes.
+  hashes. On `probe10` (byte-exact output), `admitted=0` and `new=0` because
+  every `.text` page matches the reference; the gate remains active to catch
+  regressions or new clients.
 - For a new client: re-derive/refreeze anchors, then re-acknowledge the admitted
   RIP baseline; never reuse the old client's artifacts.
 
