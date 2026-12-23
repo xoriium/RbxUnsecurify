@@ -673,6 +673,7 @@ inline bool normalize_and_build_pe(
     std::vector<uint8_t>& out_bytes,
     const std::vector<uint8_t>& raw_exe,
     const fs::path& fallback_path,
+    bool require_fallback,
     std::vector<uint8_t>& file_bytes) {
 
     auto* dos = reinterpret_cast<IMAGE_DOS_HEADER*>(out_bytes.data());
@@ -1107,40 +1108,45 @@ inline bool normalize_and_build_pe(
         df.write(reinterpret_cast<const char*>(out_bytes.data() + text_rva), text_vsz);
     }
 
-    // 4. Load and apply hash-bound fallback table
+    // 4. Load and apply hash-bound fallback table (strict when --ref / KESTREL_FALLBACK is used; optional on unpinned clients)
     FallbackTable fb_tbl;
-    if (!load_fallback_json(fallback_path, fb_tbl)) {
-        std::cerr << "[!] Failed to load residual fallback table: " << fallback_path.string() << "\n";
-        return false;
-    }
-    if (fb_tbl.ref_sha256 != "4B11406AF1918F582F95C7567EE537C13C0E19E20703FE9946A001B4CCDA3191") {
-        std::cerr << "[!] Fallback table ref_sha256 mismatch: " << fb_tbl.ref_sha256 << "\n";
-        return false;
-    }
-    if (fb_tbl.expected_count != 610 || fb_tbl.entries.size() != 610) {
-        std::cerr << "[!] Fallback table count mismatch: expected=610 got=" << fb_tbl.entries.size() << "\n";
-        return false;
-    }
-    for (const auto& e : fb_tbl.entries) {
-        if (e.rva + e.expected_out.size() > out_bytes.size() || e.expected_out.size() != e.patch.size()) {
-            std::cerr << "[!] Fallback entry out of bounds at rva=0x" << std::hex << e.rva << std::dec << "\n";
+    const bool loaded_fb = !fallback_path.empty() && load_fallback_json(fallback_path, fb_tbl);
+    if (!loaded_fb) {
+        if (require_fallback) {
+            std::cerr << "[!] Failed to load residual fallback table: " << fallback_path.string() << "\n";
             return false;
         }
-        if (std::memcmp(out_bytes.data() + e.rva, e.expected_out.data(), e.expected_out.size()) != 0) {
-            std::cerr << "[!] Fallback expected_out mismatch at rva=0x" << std::hex << e.rva << " got=";
-            for (size_t bi = 0; bi < e.expected_out.size(); ++bi) {
-                std::cerr << std::setw(2) << std::setfill('0') << static_cast<unsigned>(out_bytes[e.rva + bi]);
+        std::cout << "[NORM] fallback_skipped=1 (no fallback table)\n";
+    } else {
+        bool fb_match = (fb_tbl.ref_sha256 == "4B11406AF1918F582F95C7567EE537C13C0E19E20703FE9946A001B4CCDA3191" &&
+                         fb_tbl.expected_count == 610 && fb_tbl.entries.size() == 610);
+        if (fb_match) {
+            for (const auto& e : fb_tbl.entries) {
+                if (e.rva + e.expected_out.size() > out_bytes.size() ||
+                    e.expected_out.size() != e.patch.size() ||
+                    std::memcmp(out_bytes.data() + e.rva, e.expected_out.data(), e.expected_out.size()) != 0) {
+                    fb_match = false;
+                    if (require_fallback) {
+                        std::cerr << "[!] Fallback expected_out mismatch at rva=0x" << std::hex << e.rva << std::dec << "\n";
+                        return false;
+                    }
+                    break;
+                }
             }
-            std::cerr << " exp=";
-            for (uint8_t b : e.expected_out) {
-                std::cerr << std::setw(2) << std::setfill('0') << static_cast<unsigned>(b);
-            }
-            std::cerr << std::dec << "\n";
+        } else if (require_fallback) {
+            std::cerr << "[!] Fallback table header/count mismatch\n";
             return false;
         }
-        std::memcpy(out_bytes.data() + e.rva, e.patch.data(), e.patch.size());
+        if (fb_match) {
+            for (const auto& e : fb_tbl.entries) {
+                std::memcpy(out_bytes.data() + e.rva, e.patch.data(), e.patch.size());
+            }
+            std::cout << "[NORM] fallback_applied=" << fb_tbl.entries.size()
+                      << " ref_sha=" << fb_tbl.ref_sha256 << "\n";
+        } else {
+            std::cout << "[NORM] fallback_skipped=1 (unpinned client)\n";
+        }
     }
-    std::cout << "[NORM] fallback_applied=" << fb_tbl.entries.size() << " ref_sha=" << fb_tbl.ref_sha256 << "\n";
 
     // 5. Restore .byfron from raw_exe and fix PE headers + build raw-aligned file_bytes (proto_writer.py)
     const auto* rdos = reinterpret_cast<const IMAGE_DOS_HEADER*>(raw_exe.data());

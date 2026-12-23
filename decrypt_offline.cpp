@@ -10236,7 +10236,8 @@ int main(int argc, char* argv[]) {
                 } else {
                     fb_path = out_pe.parent_path().parent_path() / "residual_fallback.json";
                 }
-                if (!kestrel_norm::normalize_and_build_pe(out_bytes, raw_exe, fb_path, file_bytes)) {
+                const bool require_fb = !ref_path.empty() || (std::getenv("KESTREL_FALLBACK") != nullptr);
+                if (!kestrel_norm::normalize_and_build_pe(out_bytes, raw_exe, fb_path, require_fb, file_bytes)) {
                     std::cerr << "[!] normalize_and_build_pe failed\n";
                     return 1;
                 }
