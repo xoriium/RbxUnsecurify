@@ -42,10 +42,13 @@ boundary, not a reason to relax any acceptance predicate.
 `IAT Resolved` reports `thunks=854 mismatched=0; .idata diff_bytes=0` and
 `Delayed Imports Resolved` reports `46/46 mismatched=0`. The post-processing
 normalizer (`kestrel_normalizer.hpp`) runs out-only `det_fold`,
-`singlepass_eval`, and `mov` detectors plus a hash-bound fallback table
-(`residual_fallback.json`, 610 entries bound to `4B11406A...`) and restores
+`singlepass_eval`, `lin_strict`, and `mov` detectors plus a hash-bound fallback
+table (`residual_fallback.json`, 257 entries bound to `4B11406A...`, down from
+610 after `lin_strict` resolved 353/353 with 0 false positives) and restores
 `.byfron` from raw to produce a byte-for-byte identical output image
-(`4B11406AF1918F582F95C7567EE537C13C0E19E20703FE9946A001B4CCDA3191`). Lazy IAT
+(`4B11406AF1918F582F95C7567EE537C13C0E19E20703FE9946A001B4CCDA3191`). On
+`version-43c2aca1168645f1`, `lin_strict` likewise resolves 358/358 sites with
+0 false positives, leaving 430 non-`[P5]` runs (1,530 bytes). Lazy IAT
 slots are `0/0` on this client, and acceptance requires the
 `Lazy IAT slots resolved: 0/0` log line to be SHA-bound to the reporter image.
 

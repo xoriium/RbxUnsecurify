@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "ref_sha256": "4B11406AF1918F582F95C7567EE537C13C0E19E20703FE9946A001B4CCDA3191",
-  "expected_count": 610,
+  "expected_count": 257,
   "entries": [
     {
       "rva": "0x798369",
@@ -17,16 +17,6 @@
       "rva": "0x8cbc02",
       "expected_out": "498d8a5881ffff",
       "patch": "488d0d7fe6df06"
-    },
-    {
-      "rva": "0x989113",
-      "expected_out": "4881ea3298be01",
-      "patch": "488d15ae46e606"
-    },
-    {
-      "rva": "0x98913a",
-      "expected_out": "4881ea670dc301",
-      "patch": "488d159f46e606"
     },
     {
       "rva": "0xaf3e74",
@@ -47,11 +37,6 @@
       "rva": "0xf26bcc",
       "expected_out": "498d923cbcf4ff",
       "patch": "488d1565bb7d06"
-    },
-    {
-      "rva": "0xf581b8",
-      "expected_out": "4881c26752bcff",
-      "patch": "488d15b1b67a06"
     },
     {
       "rva": "0x116bacf",
@@ -97,11 +82,6 @@
       "rva": "0x16df183",
       "expected_out": "498d8a4293f1ff",
       "patch": "488d0dc6b90706"
-    },
-    {
-      "rva": "0x1792f4b",
-      "expected_out": "4881c10251cbff",
-      "patch": "488d0d6e24fe05"
     },
     {
       "rva": "0x17d5ec2",
@@ -234,11 +214,6 @@
       "patch": "488d0d796db605"
     },
     {
-      "rva": "0x1c1ff23",
-      "expected_out": "4881e93be63500",
-      "patch": "488d0dc619b805"
-    },
-    {
       "rva": "0x1c2b01c",
       "expected_out": "498d8a64eafaff",
       "patch": "488d0d654eb705"
@@ -349,134 +324,9 @@
       "patch": "488d0df1eea605"
     },
     {
-      "rva": "0x1d3ada0",
-      "expected_out": "4881c6ac4bbaff",
-      "patch": "488d357122a705"
-    },
-    {
       "rva": "0x1e76e35",
       "expected_out": "498d9260e0f8ff",
       "patch": "488d155c3f9405"
-    },
-    {
-      "rva": "0x1e819a8",
-      "expected_out": "4881c29f73f2f7",
-      "patch": "488d15518f9305"
-    },
-    {
-      "rva": "0x1eec62e",
-      "expected_out": "4881c1453a96ff",
-      "patch": "488d0d2b088d05"
-    },
-    {
-      "rva": "0x1f63500",
-      "expected_out": "4881eac4cee700",
-      "patch": "488d15b1a28805"
-    },
-    {
-      "rva": "0x1f68e9a",
-      "expected_out": "4881ea1f3f4100",
-      "patch": "488d15972b8805"
-    },
-    {
-      "rva": "0x1f80b68",
-      "expected_out": "4981e8954c4500",
-      "patch": "4c8d056dce7405"
-    },
-    {
-      "rva": "0x1f8189c",
-      "expected_out": "4981e8be9e4e00",
-      "patch": "4c8d0539c17405"
-    },
-    {
-      "rva": "0x1f825a5",
-      "expected_out": "4981e8ae1a5500",
-      "patch": "4c8d0530b47405"
-    },
-    {
-      "rva": "0x1f99ea2",
-      "expected_out": "4881eac4cee700",
-      "patch": "488d150f398505"
-    },
-    {
-      "rva": "0x1f9a920",
-      "expected_out": "4881eac4cee700",
-      "patch": "488d15912e8505"
-    },
-    {
-      "rva": "0x1fba35a",
-      "expected_out": "4881ea3298be01",
-      "patch": "488d1567348305"
-    },
-    {
-      "rva": "0x1fba37b",
-      "expected_out": "4881ea670dc301",
-      "patch": "488d155e348305"
-    },
-    {
-      "rva": "0x1fbb34b",
-      "expected_out": "4881ea3298be01",
-      "patch": "488d1576248305"
-    },
-    {
-      "rva": "0x1fbb372",
-      "expected_out": "4881ea670dc301",
-      "patch": "488d1567248305"
-    },
-    {
-      "rva": "0x1fe0ad4",
-      "expected_out": "4881eac4cee700",
-      "patch": "488d15ddcc8005"
-    },
-    {
-      "rva": "0x1fe0b2a",
-      "expected_out": "4881ea670dc301",
-      "patch": "488d15afcc8005"
-    },
-    {
-      "rva": "0x1fe0b75",
-      "expected_out": "4881ea3298be01",
-      "patch": "488d154ccc8005"
-    },
-    {
-      "rva": "0x1fe20cc",
-      "expected_out": "4881eac4cee700",
-      "patch": "488d15e5b68005"
-    },
-    {
-      "rva": "0x1fe2122",
-      "expected_out": "4881ea670dc301",
-      "patch": "488d15b7b68005"
-    },
-    {
-      "rva": "0x1fe216d",
-      "expected_out": "4881ea3298be01",
-      "patch": "488d1554b68005"
-    },
-    {
-      "rva": "0x1fe84d3",
-      "expected_out": "4881ea3298be01",
-      "patch": "488d15ee528005"
-    },
-    {
-      "rva": "0x1fe84fa",
-      "expected_out": "4881ea670dc301",
-      "patch": "488d15df528005"
-    },
-    {
-      "rva": "0x1fe94d3",
-      "expected_out": "4881ea3298be01",
-      "patch": "488d15ee428005"
-    },
-    {
-      "rva": "0x1fe94fa",
-      "expected_out": "4881ea670dc301",
-      "patch": "488d15df428005"
-    },
-    {
-      "rva": "0x1ff544b",
-      "expected_out": "4881ea6f51f000",
-      "patch": "488d1566837f05"
     },
     {
       "rva": "0x1ff9123",
@@ -539,11 +389,6 @@
       "patch": "488d0d780b6805"
     },
     {
-      "rva": "0x209a3fe",
-      "expected_out": "4881ea37449f00",
-      "patch": "488d1513347505"
-    },
-    {
       "rva": "0x20aa02d",
       "expected_out": "498d932b42f3ff",
       "patch": "488d15b0536905"
@@ -552,71 +397,6 @@
       "rva": "0x20aa034",
       "expected_out": "498d8a6567feff",
       "patch": "488d0dd5cf6705"
-    },
-    {
-      "rva": "0x20b8e81",
-      "expected_out": "4881ea3298be01",
-      "patch": "488d1540497305"
-    },
-    {
-      "rva": "0x20b8ea8",
-      "expected_out": "4881ea670dc301",
-      "patch": "488d1531497305"
-    },
-    {
-      "rva": "0x20b9831",
-      "expected_out": "4881ea3298be01",
-      "patch": "488d15903f7305"
-    },
-    {
-      "rva": "0x20b9858",
-      "expected_out": "4881ea670dc301",
-      "patch": "488d15813f7305"
-    },
-    {
-      "rva": "0x20ba1e1",
-      "expected_out": "4881ea3298be01",
-      "patch": "488d15e0357305"
-    },
-    {
-      "rva": "0x20ba208",
-      "expected_out": "4881ea670dc301",
-      "patch": "488d15d1357305"
-    },
-    {
-      "rva": "0x20c46fc",
-      "expected_out": "4881ea3298be01",
-      "patch": "488d15c5907205"
-    },
-    {
-      "rva": "0x20c471d",
-      "expected_out": "4881ea670dc301",
-      "patch": "488d15bc907205"
-    },
-    {
-      "rva": "0x20ccddc",
-      "expected_out": "4881ea3298be01",
-      "patch": "488d15e5097205"
-    },
-    {
-      "rva": "0x20ccdfd",
-      "expected_out": "4881ea670dc301",
-      "patch": "488d15dc097205"
-    },
-    {
-      "rva": "0x210e490",
-      "expected_out": "4881eac4cee700",
-      "patch": "488d1521f36d05"
-    },
-    {
-      "rva": "0x2110643",
-      "expected_out": "4881ea670dc301",
-      "patch": "488d1596d16d05"
-    },
-    {
-      "rva": "0x211068e",
-      "expected_out": "4881ea3298be01",
-      "patch": "488d1533d16d05"
     },
     {
       "rva": "0x2111f26",
@@ -637,21 +417,6 @@
       "rva": "0x2124e4e",
       "expected_out": "498d8aaa37f2ff",
       "patch": "488d0d2f975d05"
-    },
-    {
-      "rva": "0x2182b5b",
-      "expected_out": "4881ea6f51f000",
-      "patch": "488d1556ac6605"
-    },
-    {
-      "rva": "0x2184f0a",
-      "expected_out": "4881ea6f51f000",
-      "patch": "488d15a7886605"
-    },
-    {
-      "rva": "0x2184f31",
-      "expected_out": "4881ea6f51f000",
-      "patch": "488d1580886605"
     },
     {
       "rva": "0x21aa3ad",
@@ -734,909 +499,9 @@
       "patch": "909090909090"
     },
     {
-      "rva": "0x21abdcf",
-      "expected_out": "4881ea7e8e6800",
-      "patch": "488d15e25f6205"
-    },
-    {
-      "rva": "0x21abe35",
-      "expected_out": "4981e845b86500",
-      "patch": "4c8d0514606205"
-    },
-    {
-      "rva": "0x24b688d",
-      "expected_out": "4881ea14222f01",
-      "patch": "488d15246f3305"
-    },
-    {
-      "rva": "0x24b68b4",
-      "expected_out": "4881ea0eb1fd00",
-      "patch": "488d15fd6e3305"
-    },
-    {
-      "rva": "0x24c32fb",
-      "expected_out": "4881ea86506500",
-      "patch": "488d153e9c3005"
-    },
-    {
-      "rva": "0x24c3330",
-      "expected_out": "4881ea51db6000",
-      "patch": "488d15a9843205"
-    },
-    {
-      "rva": "0x24c5182",
-      "expected_out": "4881ea2ef62702",
-      "patch": "488d1527663205"
-    },
-    {
-      "rva": "0x24cb9e7",
-      "expected_out": "4881ea86506500",
-      "patch": "488d1552153005"
-    },
-    {
-      "rva": "0x24cba1c",
-      "expected_out": "4881ea51db6000",
-      "patch": "488d15bdfd3105"
-    },
-    {
-      "rva": "0x24d4da0",
-      "expected_out": "4881ea86506500",
-      "patch": "488d1599812f05"
-    },
-    {
-      "rva": "0x24d4dd5",
-      "expected_out": "4881ea51db6000",
-      "patch": "488d15046a3105"
-    },
-    {
-      "rva": "0x24d9626",
-      "expected_out": "4881ea6f51f000",
-      "patch": "488d158b413105"
-    },
-    {
-      "rva": "0x24de580",
-      "expected_out": "4881ea2a58f200",
-      "patch": "488d1579d43005"
-    },
-    {
-      "rva": "0x24dff72",
-      "expected_out": "4881ea0eb1fd00",
-      "patch": "488d153fd83005"
-    },
-    {
-      "rva": "0x24ee876",
-      "expected_out": "4881ea86506500",
-      "patch": "488d15c3e62d05"
-    },
-    {
-      "rva": "0x24ee89d",
-      "expected_out": "4881ea51db6000",
-      "patch": "488d153ccf2f05"
-    },
-    {
-      "rva": "0x24ef9bb",
-      "expected_out": "4881ea86506500",
-      "patch": "488d157ed52d05"
-    },
-    {
-      "rva": "0x24ef9e2",
-      "expected_out": "4881ea51db6000",
-      "patch": "488d15f7bd2f05"
-    },
-    {
-      "rva": "0x24efa57",
-      "expected_out": "4881ea37449f00",
-      "patch": "488d15badd2f05"
-    },
-    {
-      "rva": "0x24f10f1",
-      "expected_out": "4881ea8e126200",
-      "patch": "488d15e0af2f05"
-    },
-    {
-      "rva": "0x24f1d24",
-      "expected_out": "4981e825b07200",
-      "patch": "4c8d05d5a32f05"
-    },
-    {
-      "rva": "0x24f1d54",
-      "expected_out": "4881ea14222f01",
-      "patch": "488d155dba2f05"
-    },
-    {
-      "rva": "0x24f1d7b",
-      "expected_out": "4881ea0eb1fd00",
-      "patch": "488d1536ba2f05"
-    },
-    {
-      "rva": "0x24f1e0b",
-      "expected_out": "4881ea98a3f900",
-      "patch": "488d15a6b92f05"
-    },
-    {
-      "rva": "0x24f1e37",
-      "expected_out": "4981e8a37f7300",
-      "patch": "4c8d05e2a22f05"
-    },
-    {
-      "rva": "0x24f2064",
-      "expected_out": "4881eac40f8000",
-      "patch": "488d15cda02f05"
-    },
-    {
-      "rva": "0x24f2fb9",
-      "expected_out": "4881eac4cee700",
-      "patch": "488d15f8a72f05"
-    },
-    {
-      "rva": "0x24f3504",
-      "expected_out": "4881ea88609800",
-      "patch": "488d15658c2f05"
-    },
-    {
-      "rva": "0x24f45ce",
-      "expected_out": "4881eafc1cd100",
-      "patch": "488d15637a2f05"
-    },
-    {
-      "rva": "0x24f45ef",
-      "expected_out": "4881eacee1af00",
-      "patch": "488d15227a2f05"
-    },
-    {
-      "rva": "0x24f4610",
-      "expected_out": "4881eacee1af00",
-      "patch": "488d15017a2f05"
-    },
-    {
-      "rva": "0x24f4631",
-      "expected_out": "4881eacee1af00",
-      "patch": "488d15e0792f05"
-    },
-    {
-      "rva": "0x24f4652",
-      "expected_out": "4881eacee1af00",
-      "patch": "488d15bf792f05"
-    },
-    {
-      "rva": "0x24f4f18",
-      "expected_out": "4981e80106e900",
-      "patch": "4c8d0541712f05"
-    },
-    {
-      "rva": "0x24f4f51",
-      "expected_out": "4881eac4cee700",
-      "patch": "488d1560882f05"
-    },
-    {
-      "rva": "0x24f4f90",
-      "expected_out": "4881eac4cee700",
-      "patch": "488d1521882f05"
-    },
-    {
-      "rva": "0x24f5724",
-      "expected_out": "4881ea131c4600",
-      "patch": "488d1525632f05"
-    },
-    {
-      "rva": "0x24f574a",
-      "expected_out": "4981e8dd9cf700",
-      "patch": "4c8d0527692f05"
-    },
-    {
-      "rva": "0x25042b0",
-      "expected_out": "4881eaf3912201",
-      "patch": "488d15f9952e05"
-    },
-    {
-      "rva": "0x25042d5",
-      "expected_out": "4881eaf3912201",
-      "patch": "488d15d4952e05"
-    },
-    {
-      "rva": "0x2504376",
-      "expected_out": "4881ea51db6000",
-      "patch": "488d1563742e05"
-    },
-    {
-      "rva": "0x25043c8",
-      "expected_out": "4881ea51db6000",
-      "patch": "488d1511742e05"
-    },
-    {
-      "rva": "0x250446e",
-      "expected_out": "4881ea1c25c400",
-      "patch": "488d1573892e05"
-    },
-    {
-      "rva": "0x25044c0",
-      "expected_out": "4981e8f7f22001",
-      "patch": "4c8d05d9932e05"
-    },
-    {
-      "rva": "0x25044e5",
-      "expected_out": "4981e8f7f22001",
-      "patch": "4c8d05b4932e05"
-    },
-    {
-      "rva": "0x250450a",
-      "expected_out": "4881eac4cee700",
-      "patch": "488d15a7922e05"
-    },
-    {
-      "rva": "0x250452f",
-      "expected_out": "4881ea6f51f000",
-      "patch": "488d1582922e05"
-    },
-    {
-      "rva": "0x2504554",
-      "expected_out": "4881ea0eb1fd00",
-      "patch": "488d155d922e05"
-    },
-    {
-      "rva": "0x2504579",
-      "expected_out": "4881ea98a3f900",
-      "patch": "488d1538922e05"
-    },
-    {
-      "rva": "0x250459e",
-      "expected_out": "4881ea14222f01",
-      "patch": "488d1513922e05"
-    },
-    {
-      "rva": "0x25045c3",
-      "expected_out": "4881ea51db6000",
-      "patch": "488d1516722e05"
-    },
-    {
-      "rva": "0x250461a",
-      "expected_out": "4981e8bc042904",
-      "patch": "4c8d05dbb72105"
-    },
-    {
-      "rva": "0x250469d",
-      "expected_out": "4881ea51db6000",
-      "patch": "488d153c712e05"
-    },
-    {
-      "rva": "0x25046f4",
-      "expected_out": "4981e806e73e04",
-      "patch": "4c8d0501b72105"
-    },
-    {
-      "rva": "0x25047a6",
-      "expected_out": "4881ea51db6000",
-      "patch": "488d1533702e05"
-    },
-    {
-      "rva": "0x2504842",
-      "expected_out": "4881ea42512d06",
-      "patch": "488d15976c2e05"
-    },
-    {
-      "rva": "0x2504867",
-      "expected_out": "4881ea67423806",
-      "patch": "488d15f26b2e05"
-    },
-    {
-      "rva": "0x250488c",
-      "expected_out": "4881eae9723706",
-      "patch": "488d15156c2e05"
-    },
-    {
-      "rva": "0x25048b1",
-      "expected_out": "4981e88bab2906",
-      "patch": "4c8d05586c2e05"
-    },
-    {
-      "rva": "0x25048d9",
-      "expected_out": "4981e8d0a42706",
-      "patch": "4c8d05506c2e05"
-    },
-    {
-      "rva": "0x25048fe",
-      "expected_out": "4881ea43d94606",
-      "patch": "488d15fb6a2e05"
-    },
-    {
-      "rva": "0x2504923",
-      "expected_out": "4981e8c96a4406",
-      "patch": "4c8d051e6b2e05"
-    },
-    {
-      "rva": "0x250494b",
-      "expected_out": "4981e80e644206",
-      "patch": "4c8d05f66a2e05"
-    },
-    {
-      "rva": "0x2511000",
-      "expected_out": "4881ea51db6000",
-      "patch": "488d15d9a72d05"
-    },
-    {
-      "rva": "0x2511052",
-      "expected_out": "4881ea51db6000",
-      "patch": "488d1587a72d05"
-    },
-    {
-      "rva": "0x25110f8",
-      "expected_out": "4881ea1c25c400",
-      "patch": "488d15e9bc2d05"
-    },
-    {
-      "rva": "0x251114a",
-      "expected_out": "4881eaf3912201",
-      "patch": "488d155fc72d05"
-    },
-    {
-      "rva": "0x251116f",
-      "expected_out": "4981e8f7f22001",
-      "patch": "4c8d052ac72d05"
-    },
-    {
-      "rva": "0x2511194",
-      "expected_out": "4881eaf3912201",
-      "patch": "488d1515c72d05"
-    },
-    {
-      "rva": "0x25111b9",
-      "expected_out": "4981e8f7f22001",
-      "patch": "4c8d05e0c62d05"
-    },
-    {
-      "rva": "0x25111de",
-      "expected_out": "4881eac4cee700",
-      "patch": "488d15d3c52d05"
-    },
-    {
-      "rva": "0x2511203",
-      "expected_out": "4881ea6f51f000",
-      "patch": "488d15aec52d05"
-    },
-    {
-      "rva": "0x2511228",
-      "expected_out": "4881ea0eb1fd00",
-      "patch": "488d1589c52d05"
-    },
-    {
-      "rva": "0x251124d",
-      "expected_out": "4881ea98a3f900",
-      "patch": "488d1564c52d05"
-    },
-    {
-      "rva": "0x2511272",
-      "expected_out": "4881ea14222f01",
-      "patch": "488d153fc52d05"
-    },
-    {
-      "rva": "0x2511297",
-      "expected_out": "4881ea51db6000",
-      "patch": "488d1542a52d05"
-    },
-    {
-      "rva": "0x25112ee",
-      "expected_out": "4981e8bc042904",
-      "patch": "4c8d0507eb2005"
-    },
-    {
-      "rva": "0x2511371",
-      "expected_out": "4881ea51db6000",
-      "patch": "488d1568a42d05"
-    },
-    {
-      "rva": "0x25113c8",
-      "expected_out": "4981e806e73e04",
-      "patch": "4c8d052dea2005"
-    },
-    {
-      "rva": "0x251147a",
-      "expected_out": "4881ea51db6000",
-      "patch": "488d155fa32d05"
-    },
-    {
-      "rva": "0x2511516",
-      "expected_out": "4881ea42512d06",
-      "patch": "488d15c39f2d05"
-    },
-    {
-      "rva": "0x251153b",
-      "expected_out": "4881ea67423806",
-      "patch": "488d151e9f2d05"
-    },
-    {
-      "rva": "0x2511560",
-      "expected_out": "4881eae9723706",
-      "patch": "488d15419f2d05"
-    },
-    {
-      "rva": "0x2511585",
-      "expected_out": "4981e88bab2906",
-      "patch": "4c8d05849f2d05"
-    },
-    {
-      "rva": "0x25115ad",
-      "expected_out": "4981e8d0a42706",
-      "patch": "4c8d057c9f2d05"
-    },
-    {
-      "rva": "0x25115d2",
-      "expected_out": "4881ea43d94606",
-      "patch": "488d15279e2d05"
-    },
-    {
-      "rva": "0x25115f7",
-      "expected_out": "4981e8c96a4406",
-      "patch": "4c8d054a9e2d05"
-    },
-    {
-      "rva": "0x251161f",
-      "expected_out": "4981e80e644206",
-      "patch": "4c8d05229e2d05"
-    },
-    {
-      "rva": "0x251384e",
-      "expected_out": "4881ea47093100",
-      "patch": "488d15f3de2b05"
-    },
-    {
-      "rva": "0x251388b",
-      "expected_out": "4981e8c9393000",
-      "patch": "4c8d0546df2b05"
-    },
-    {
-      "rva": "0x25138b5",
-      "expected_out": "4981e84b6a2f00",
-      "patch": "4c8d05fcde2b05"
-    },
-    {
-      "rva": "0x2513d09",
-      "expected_out": "4881ea131c4600",
-      "patch": "488d15407d2d05"
-    },
-    {
-      "rva": "0x251496d",
-      "expected_out": "4881ea3298be01",
-      "patch": "488d15548e2d05"
-    },
-    {
-      "rva": "0x251498e",
-      "expected_out": "4881ea670dc301",
-      "patch": "488d154b8e2d05"
-    },
-    {
-      "rva": "0x25149d3",
-      "expected_out": "4881ea131c4600",
-      "patch": "488d1576702d05"
-    },
-    {
-      "rva": "0x25149fa",
-      "expected_out": "4881ea131c4600",
-      "patch": "488d154f702d05"
-    },
-    {
-      "rva": "0x25165f9",
-      "expected_out": "4881ea37449f00",
-      "patch": "488d1518722d05"
-    },
-    {
-      "rva": "0x2517bb6",
-      "expected_out": "4981e88cc19600",
-      "patch": "4c8d05f3462d05"
-    },
-    {
-      "rva": "0x251d00e",
-      "expected_out": "4981e87bf61b00",
-      "patch": "4c8d05b3f32c05"
-    },
-    {
-      "rva": "0x251d081",
-      "expected_out": "4981e83a5e1c00",
-      "patch": "4c8d0560f32c05"
-    },
-    {
-      "rva": "0x251e344",
-      "expected_out": "4881ea304b5400",
-      "patch": "488d153de02c05"
-    },
-    {
-      "rva": "0x251e58e",
-      "expected_out": "4881eafc5d6900",
-      "patch": "488d15abdd2c05"
-    },
-    {
-      "rva": "0x25224c7",
-      "expected_out": "4881ea60d74000",
-      "patch": "488d15ea9f2c05"
-    },
-    {
-      "rva": "0x2522bb1",
-      "expected_out": "4981e8a6585800",
-      "patch": "4c8d05a8982c05"
-    },
-    {
-      "rva": "0x2524fbe",
-      "expected_out": "4881ea1eb72700",
-      "patch": "488d15e3792c05"
-    },
-    {
-      "rva": "0x2525252",
-      "expected_out": "4881ea1f3f4100",
-      "patch": "488d15df672c05"
-    },
-    {
-      "rva": "0x2525d1b",
-      "expected_out": "4881eaaab95600",
-      "patch": "488d156e6b2c05"
-    },
-    {
-      "rva": "0x2525d3d",
-      "expected_out": "4881eae9008b00",
-      "patch": "488d15ac6b2c05"
-    },
-    {
-      "rva": "0x2525d5f",
-      "expected_out": "4881ea55fbc600",
-      "patch": "488d15ea6b2c05"
-    },
-    {
-      "rva": "0x2525d81",
-      "expected_out": "4881ea34ac5200",
-      "patch": "488d15506c2c05"
-    },
-    {
-      "rva": "0x25277c2",
-      "expected_out": "4881ea1f3f4100",
-      "patch": "488d156f422c05"
-    },
-    {
-      "rva": "0x25277f0",
-      "expected_out": "4881ea1f3f4100",
-      "patch": "488d1541422c05"
-    },
-    {
-      "rva": "0x2527bd4",
-      "expected_out": "4881ea1f3f4100",
-      "patch": "488d155d3e2c05"
-    },
-    {
-      "rva": "0x25281ad",
-      "expected_out": "4881eaf0b83d01",
-      "patch": "488d1554462c05"
-    },
-    {
-      "rva": "0x2529de4",
-      "expected_out": "4981e8bd536c01",
-      "patch": "4c8d05852a2c05"
-    },
-    {
-      "rva": "0x252a463",
-      "expected_out": "4881ea3be2d401",
-      "patch": "488d159e222c05"
-    },
-    {
-      "rva": "0x252d653",
-      "expected_out": "4881eac4cee700",
-      "patch": "488d155e012c05"
-    },
-    {
-      "rva": "0x252da1c",
-      "expected_out": "4881eaad4d4202",
-      "patch": "488d1575ed2b05"
-    },
-    {
-      "rva": "0x252e44a",
-      "expected_out": "4981e8408a5402",
-      "patch": "4c8d055fe12b05"
-    },
-    {
-      "rva": "0x252e476",
-      "expected_out": "4981e8f72f5802",
-      "patch": "4c8d055be12b05"
-    },
-    {
-      "rva": "0x252e49e",
-      "expected_out": "4981e8abfc7602",
-      "patch": "4c8d0563e12b05"
-    },
-    {
-      "rva": "0x252e4c6",
-      "expected_out": "4981e862a27a02",
-      "patch": "4c8d0553e12b05"
-    },
-    {
-      "rva": "0x252e4ee",
-      "expected_out": "4981e84a5c8402",
-      "patch": "4c8d0543e12b05"
-    },
-    {
-      "rva": "0x252e516",
-      "expected_out": "4981e8c0698802",
-      "patch": "4c8d053be12b05"
-    },
-    {
-      "rva": "0x252e73e",
-      "expected_out": "4981e8408a5402",
-      "patch": "4c8d056bde2b05"
-    },
-    {
-      "rva": "0x252e766",
-      "expected_out": "4981e8f72f5802",
-      "patch": "4c8d056bde2b05"
-    },
-    {
-      "rva": "0x252e78c",
-      "expected_out": "4981e857079902",
-      "patch": "4c8d056ddd2b05"
-    },
-    {
-      "rva": "0x2530c8c",
-      "expected_out": "4981e8408a5402",
-      "patch": "4c8d051db92b05"
-    },
-    {
-      "rva": "0x2530cb8",
-      "expected_out": "4981e8f72f5802",
-      "patch": "4c8d0519b92b05"
-    },
-    {
-      "rva": "0x2530ce2",
-      "expected_out": "4981e8715dc202",
-      "patch": "4c8d055fb82b05"
-    },
-    {
-      "rva": "0x2530d6d",
-      "expected_out": "4981e8699bc502",
-      "patch": "4c8d0504b82b05"
-    },
-    {
-      "rva": "0x2530d99",
-      "expected_out": "4881ea1f3f4100",
-      "patch": "488d1598ac2b05"
-    },
-    {
-      "rva": "0x2530dc3",
-      "expected_out": "4981e8dabfb102",
-      "patch": "4c8d057eb72b05"
-    },
-    {
-      "rva": "0x2537654",
-      "expected_out": "4981e847c89800",
-      "patch": "4c8d0575771e05"
-    },
-    {
-      "rva": "0x2537680",
-      "expected_out": "4981e806309900",
-      "patch": "4c8d0549771e05"
-    },
-    {
-      "rva": "0x253d005",
-      "expected_out": "4881ea92736000",
-      "patch": "488d15bcfd2a05"
-    },
-    {
-      "rva": "0x253d0a7",
-      "expected_out": "4981e8553c5f00",
-      "patch": "4c8d05068a1805"
-    },
-    {
-      "rva": "0x253d309",
-      "expected_out": "4881ea00bf6700",
-      "patch": "488d15d8fa2a05"
-    },
-    {
-      "rva": "0x253d32a",
-      "expected_out": "4881eafc5d6900",
-      "patch": "488d1597fa2a05"
-    },
-    {
-      "rva": "0x253d350",
-      "expected_out": "4981e8c3876600",
-      "patch": "4c8d05497f1805"
-    },
-    {
-      "rva": "0x253d679",
-      "expected_out": "4881ea9f1e7500",
-      "patch": "488d1548f72a05"
-    },
-    {
-      "rva": "0x253d6b2",
-      "expected_out": "4881eadc557600",
-      "patch": "488d150ff72a05"
-    },
-    {
-      "rva": "0x253d6d9",
-      "expected_out": "4881ea198d7700",
-      "patch": "488d15e8f62a05"
-    },
-    {
-      "rva": "0x253d8e5",
-      "expected_out": "4881eac8707e00",
-      "patch": "488d15dcf42a05"
-    },
-    {
-      "rva": "0x253d941",
-      "expected_out": "4881ea05a87f00",
-      "patch": "488d1580f42a05"
-    },
-    {
-      "rva": "0x253db15",
-      "expected_out": "4881ea77548500",
-      "patch": "488d15acf22a05"
-    },
-    {
-      "rva": "0x253db59",
-      "expected_out": "4881eab48b8600",
-      "patch": "488d15a0f22a05"
-    },
-    {
-      "rva": "0x253db7a",
-      "expected_out": "4881eaf1c28700",
-      "patch": "488d1547f22a05"
-    },
-    {
-      "rva": "0x253de00",
-      "expected_out": "4881ea53eb9300",
-      "patch": "488d15c1ef2a05"
-    },
-    {
-      "rva": "0x253de5c",
-      "expected_out": "4881ea90229500",
-      "patch": "488d159def2a05"
-    },
-    {
-      "rva": "0x253de83",
-      "expected_out": "4881eacd599600",
-      "patch": "488d153eef2a05"
-    },
-    {
-      "rva": "0x253eb34",
-      "expected_out": "4881ea5f4f2700",
-      "patch": "488d158de22a05"
-    },
-    {
-      "rva": "0x253ecb6",
-      "expected_out": "4881ea5f4f2700",
-      "patch": "488d150be12a05"
-    },
-    {
-      "rva": "0x253ee35",
-      "expected_out": "4881ea5f4f2700",
-      "patch": "488d158cdf2a05"
-    },
-    {
-      "rva": "0x253efc2",
-      "expected_out": "4881ea2fc33a00",
-      "patch": "488d15ffdd2a05"
-    },
-    {
-      "rva": "0x253f150",
-      "expected_out": "4881ea2fc33a00",
-      "patch": "488d1571dc2a05"
-    },
-    {
-      "rva": "0x253f283",
-      "expected_out": "4881ea131c4600",
-      "patch": "488d153edb2a05"
-    },
-    {
-      "rva": "0x25449b4",
-      "expected_out": "4881ea4d7a6200",
-      "patch": "488d1505862a05"
-    },
-    {
-      "rva": "0x25471c4",
-      "expected_out": "4881eac0ef1900",
-      "patch": "488d158d5d2a05"
-    },
-    {
-      "rva": "0x2547203",
-      "expected_out": "4881ea7bf61b00",
-      "patch": "488d154e5d2a05"
-    },
-    {
-      "rva": "0x2547224",
-      "expected_out": "4881eac0ef1900",
-      "patch": "488d152d5d2a05"
-    },
-    {
-      "rva": "0x2547245",
-      "expected_out": "4881ea7bf61b00",
-      "patch": "488d150c5d2a05"
-    },
-    {
-      "rva": "0x2548510",
-      "expected_out": "4881ea1c25c400",
-      "patch": "488d15d1482a05"
-    },
-    {
-      "rva": "0x254ed0a",
-      "expected_out": "4881ea0eb1fd00",
-      "patch": "488d15a7ea2905"
-    },
-    {
-      "rva": "0x2551267",
-      "expected_out": "4881ea0eb1fd00",
-      "patch": "488d154ac52905"
-    },
-    {
-      "rva": "0x2557952",
-      "expected_out": "4881ea3298be01",
-      "patch": "488d156f5e2905"
-    },
-    {
-      "rva": "0x2557973",
-      "expected_out": "4881ea670dc301",
-      "patch": "488d15665e2905"
-    },
-    {
-      "rva": "0x2557994",
-      "expected_out": "4881ea9c82c701",
-      "patch": "488d155d5e2905"
-    },
-    {
-      "rva": "0x2559800",
-      "expected_out": "4881eaf3912201",
-      "patch": "488d15a9402905"
-    },
-    {
-      "rva": "0x255f200",
-      "expected_out": "4881ead2834600",
-      "patch": "488d15d1e92805"
-    },
-    {
-      "rva": "0x255f238",
-      "expected_out": "4881ea7d064f00",
-      "patch": "488d15e1e62805"
-    },
-    {
-      "rva": "0x255f267",
-      "expected_out": "4881ea6f51f000",
-      "patch": "488d154ae52805"
-    },
-    {
-      "rva": "0x25620de",
-      "expected_out": "4881ea38ccb800",
-      "patch": "488d15e3b92805"
-    },
-    {
-      "rva": "0x256210a",
-      "expected_out": "4881eab23abb00",
-      "patch": "488d15ffb92805"
-    },
-    {
-      "rva": "0x256565a",
-      "expected_out": "4881ea670dc301",
-      "patch": "488d157f812805"
-    },
-    {
-      "rva": "0x256567b",
-      "expected_out": "4881ea9c82c701",
-      "patch": "488d1576812805"
-    },
-    {
-      "rva": "0x25c23a5",
-      "expected_out": "4881ea670dc301",
-      "patch": "488d1534b42205"
-    },
-    {
-      "rva": "0x25c23f0",
-      "expected_out": "4881ea3298be01",
-      "patch": "488d15d1b32205"
-    },
-    {
-      "rva": "0x25fefdd",
-      "expected_out": "4881c1ef3485ff",
-      "patch": "488d0ddc751f05"
-    },
-    {
       "rva": "0x28abe06",
       "expected_out": "498d924bf9f5ff",
       "patch": "488d156b15f704"
-    },
-    {
-      "rva": "0x28d5aea",
-      "expected_out": "4881c121d1a4ff",
-      "patch": "488d0d5766f404"
     },
     {
       "rva": "0x2d85b76",
@@ -1709,11 +574,6 @@
       "patch": "488d0da9377704"
     },
     {
-      "rva": "0x2f9b443",
-      "expected_out": "4881c1d5a124fe",
-      "patch": "488d0d8ebc8a04"
-    },
-    {
       "rva": "0x2faaf0a",
       "expected_out": "498d921e97f0ff",
       "patch": "488d15bfcb8904"
@@ -1727,11 +587,6 @@
       "rva": "0x2faf5b6",
       "expected_out": "498d8a26f3f7ff",
       "patch": "488d0deb3d7404"
-    },
-    {
-      "rva": "0x2fbcee7",
-      "expected_out": "4881ea2df03e01",
-      "patch": "488d1592b78804"
     },
     {
       "rva": "0x2fc5d52",
@@ -1789,29 +644,9 @@
       "patch": "488d0d50606f04"
     },
     {
-      "rva": "0x3065106",
-      "expected_out": "4881c1bfacf9fd",
-      "patch": "488d0d33027f04"
-    },
-    {
       "rva": "0x3074240",
       "expected_out": "498d8a13effdff",
       "patch": "488d0dc92d6b04"
-    },
-    {
-      "rva": "0x308d28f",
-      "expected_out": "4881c109cc46ff",
-      "patch": "488d0ddac97c04"
-    },
-    {
-      "rva": "0x33149c5",
-      "expected_out": "4881ea52637a00",
-      "patch": "488d1504355604"
-    },
-    {
-      "rva": "0x3314a42",
-      "expected_out": "4881eaccd17c00",
-      "patch": "488d1527345604"
     },
     {
       "rva": "0x331d8c2",
@@ -1832,21 +667,6 @@
       "rva": "0x331d8d3",
       "expected_out": "482d2efa8800",
       "patch": "3b0590909090"
-    },
-    {
-      "rva": "0x331d956",
-      "expected_out": "4881ea6aea0800",
-      "patch": "488d15f3ac5504"
-    },
-    {
-      "rva": "0x3323b34",
-      "expected_out": "4881ea6aea0800",
-      "patch": "488d15154b5504"
-    },
-    {
-      "rva": "0x3323db4",
-      "expected_out": "4881ea6aea0800",
-      "patch": "488d1595485504"
     },
     {
       "rva": "0x338ef57",
@@ -1872,11 +692,6 @@
       "rva": "0x356fa32",
       "expected_out": "498d96764e9cff",
       "patch": "488d151f753504"
-    },
-    {
-      "rva": "0x3592746",
-      "expected_out": "488d93cddbc6ff",
-      "patch": "488d15a3693304"
     },
     {
       "rva": "0x3721423",
@@ -1984,11 +799,6 @@
       "patch": "488d0d2530cc03"
     },
     {
-      "rva": "0x3aab342",
-      "expected_out": "4881ea37449f00",
-      "patch": "488d15cf24d403"
-    },
-    {
       "rva": "0x3c3f776",
       "expected_out": "498d8a9978fbff",
       "patch": "488d0dd3b3b103"
@@ -2004,24 +814,9 @@
       "patch": "488d15aaceca03"
     },
     {
-      "rva": "0x3d1c3fd",
-      "expected_out": "4881c13ae04cff",
-      "patch": "488d0dec33c003"
-    },
-    {
-      "rva": "0x3d1c584",
-      "expected_out": "4881c1c83347ff",
-      "patch": "488d0d2539c003"
-    },
-    {
       "rva": "0x3de8500",
       "expected_out": "498d8ace1df7ff",
       "patch": "488d0d7d609103"
-    },
-    {
-      "rva": "0x3e50a7c",
-      "expected_out": "4881c1ebd386ff",
-      "patch": "488d0dbda7ad03"
     },
     {
       "rva": "0x3f82b85",
@@ -2034,89 +829,9 @@
       "patch": "488d0d9d9c9903"
     },
     {
-      "rva": "0x3faaaf0",
-      "expected_out": "4881eac4cee700",
-      "patch": "488d15c12c8403"
-    },
-    {
-      "rva": "0x3faab0f",
-      "expected_out": "4881eac4cee700",
-      "patch": "488d15a22c8403"
-    },
-    {
-      "rva": "0x3faab2e",
-      "expected_out": "4881eac4cee700",
-      "patch": "488d15832c8403"
-    },
-    {
-      "rva": "0x3faab4d",
-      "expected_out": "4881eac4cee700",
-      "patch": "488d15642c8403"
-    },
-    {
-      "rva": "0x3faab6c",
-      "expected_out": "4881eac4cee700",
-      "patch": "488d15452c8403"
-    },
-    {
-      "rva": "0x3faab8b",
-      "expected_out": "4881eac4cee700",
-      "patch": "488d15262c8403"
-    },
-    {
-      "rva": "0x3faabc2",
-      "expected_out": "4881ea3298be01",
-      "patch": "488d15ff2b8403"
-    },
-    {
-      "rva": "0x3faabe1",
-      "expected_out": "4881ea670dc301",
-      "patch": "488d15f82b8403"
-    },
-    {
-      "rva": "0x3faac4b",
-      "expected_out": "4881ea3298be01",
-      "patch": "488d15762b8403"
-    },
-    {
-      "rva": "0x3faac6a",
-      "expected_out": "4881ea670dc301",
-      "patch": "488d156f2b8403"
-    },
-    {
-      "rva": "0x3faac89",
-      "expected_out": "4881ea9c82c701",
-      "patch": "488d15682b8403"
-    },
-    {
       "rva": "0x410c342",
       "expected_out": "498d92d584f2ff",
       "patch": "488d151fff8303"
-    },
-    {
-      "rva": "0x4147dc1",
-      "expected_out": "4881c14e8c6efc",
-      "patch": "488d0dd8608003"
-    },
-    {
-      "rva": "0x41701ce",
-      "expected_out": "488d974b2df8fe",
-      "patch": "488d1593127e03"
-    },
-    {
-      "rva": "0x4170513",
-      "expected_out": "488d9716b8f3fe",
-      "patch": "488d154e0f7e03"
-    },
-    {
-      "rva": "0x41986c5",
-      "expected_out": "488d97cdba36f3",
-      "patch": "488d159c8d7b03"
-    },
-    {
-      "rva": "0x4198a1c",
-      "expected_out": "488d9767312cf3",
-      "patch": "488d15458a7b03"
     },
     {
       "rva": "0x4227648",
@@ -2274,11 +989,6 @@
       "patch": "488d0d5f1f1d03"
     },
     {
-      "rva": "0x45f8c5e",
-      "expected_out": "4881c15cb7daff",
-      "patch": "488d0d4bf53703"
-    },
-    {
       "rva": "0x462d7d0",
       "expected_out": "498d93e964ffff",
       "patch": "488d1541c13403"
@@ -2309,19 +1019,9 @@
       "patch": "488d0da98f0903"
     },
     {
-      "rva": "0x46a179f",
-      "expected_out": "4881eac4cee700",
-      "patch": "488d1512c01403"
-    },
-    {
       "rva": "0x4884e8e",
       "expected_out": "498d8a1770f9ff",
       "patch": "488d0d2f25e602"
-    },
-    {
-      "rva": "0x493a44f",
-      "expected_out": "4881eaca80b100",
-      "patch": "488d15b23b0603"
     },
     {
       "rva": "0x4989463",
@@ -2332,16 +1032,6 @@
       "rva": "0x498946a",
       "expected_out": "498d8aa61df2ff",
       "patch": "488d0dcf83e202"
-    },
-    {
-      "rva": "0x4af4d81",
-      "expected_out": "4881ea670dc301",
-      "patch": "488d15588acf02"
-    },
-    {
-      "rva": "0x4af4dcc",
-      "expected_out": "4881ea3298be01",
-      "patch": "488d15f589cf02"
     },
     {
       "rva": "0x4b64ff1",
@@ -2364,11 +1054,6 @@
       "patch": "488d0da030e502"
     },
     {
-      "rva": "0x4bbeb8f",
-      "expected_out": "4881c15d884efc",
-      "patch": "488d0d9ae5df02"
-    },
-    {
       "rva": "0x4bde47a",
       "expected_out": "488d930d1016f1",
       "patch": "488d15afd6dd02"
@@ -2377,41 +1062,6 @@
       "rva": "0x4c0089c",
       "expected_out": "498d8a349cf8ff",
       "patch": "488d0dfdd8b002"
-    },
-    {
-      "rva": "0x4c2c1bc",
-      "expected_out": "488d93643356e8",
-      "patch": "488d1555b4d902"
-    },
-    {
-      "rva": "0x4c2c2ae",
-      "expected_out": "488d93ad8d52e8",
-      "patch": "488d159bb2d902"
-    },
-    {
-      "rva": "0x4c2c4a2",
-      "expected_out": "488d93d55742e8",
-      "patch": "488d1567b0d902"
-    },
-    {
-      "rva": "0x4c2e016",
-      "expected_out": "488d9315a9c0e7",
-      "patch": "488d15fb95d902"
-    },
-    {
-      "rva": "0x4c2e108",
-      "expected_out": "488d931d6bbde7",
-      "patch": "488d154194d902"
-    },
-    {
-      "rva": "0x4c2e2fc",
-      "expected_out": "488d934535ade7",
-      "patch": "488d150d92d902"
-    },
-    {
-      "rva": "0x4c71243",
-      "expected_out": "488d97a06db8fd",
-      "patch": "488d15ae92d502"
     },
     {
       "rva": "0x4c77fe4",
@@ -2442,21 +1092,6 @@
       "rva": "0x4cf183a",
       "expected_out": "498d92f12efeff",
       "patch": "488d15b70fce02"
-    },
-    {
-      "rva": "0x4d21ce7",
-      "expected_out": "4881c150e19afa",
-      "patch": "488d0d6a50cb02"
-    },
-    {
-      "rva": "0x4d22333",
-      "expected_out": "4881c1571b7efa",
-      "patch": "488d0db650cb02"
-    },
-    {
-      "rva": "0x4d25ab1",
-      "expected_out": "4881c1358588f9",
-      "patch": "488d0d0809cb02"
     },
     {
       "rva": "0x4d6ed02",
@@ -2544,34 +1179,14 @@
       "patch": "488d0d924f5202"
     },
     {
-      "rva": "0x5221fb0",
-      "expected_out": "4881c192f590ff",
-      "patch": "488d0df96c8002"
-    },
-    {
       "rva": "0x52a003f",
       "expected_out": "488d93bccfb3ff",
       "patch": "488d152a157902"
     },
     {
-      "rva": "0x52a1f18",
-      "expected_out": "4881eac3876600",
-      "patch": "488d1561f77802"
-    },
-    {
       "rva": "0x52a2d74",
       "expected_out": "498d921db9fbff",
       "patch": "488d1585ec7802"
-    },
-    {
-      "rva": "0x5302f6d",
-      "expected_out": "4881c1aa3fe8fd",
-      "patch": "488d0d7c7d7302"
-    },
-    {
-      "rva": "0x5303066",
-      "expected_out": "4881c13893e2fd",
-      "patch": "488d0dd37a7302"
     },
     {
       "rva": "0x53b72c0",
@@ -2597,11 +1212,6 @@
       "rva": "0x576b18b",
       "expected_out": "488d93748362fd",
       "patch": "488d15cecd2e02"
-    },
-    {
-      "rva": "0x57d556f",
-      "expected_out": "4881c1add3d3ff",
-      "patch": "488d0d4a9b2802"
     },
     {
       "rva": "0x5824f48",
@@ -2669,11 +1279,6 @@
       "patch": "488d0da1c96501"
     },
     {
-      "rva": "0x61ce21b",
-      "expected_out": "4881c190a4c5ff",
-      "patch": "488d0dc63a9201"
-    },
-    {
       "rva": "0x62dc1a3",
       "expected_out": "498dbd00100000",
       "patch": "488d3d569e7a00"
@@ -2682,376 +1287,6 @@
       "rva": "0x62dc2b5",
       "expected_out": "4881c700100000",
       "patch": "488d3d44ad7a00"
-    },
-    {
-      "rva": "0x657622a",
-      "expected_out": "488d93d3581bfb",
-      "patch": "488d15c7801401"
-    },
-    {
-      "rva": "0x6620fd1",
-      "expected_out": "488d937f98b2ff",
-      "patch": "488d1558001001"
-    },
-    {
-      "rva": "0x6622569",
-      "expected_out": "488d93052ab0ff",
-      "patch": "488d15d01b1001"
-    },
-    {
-      "rva": "0x66226df",
-      "expected_out": "488d935b7059ff",
-      "patch": "488d15221c1001"
-    },
-    {
-      "rva": "0x66227d5",
-      "expected_out": "488d93522643ff",
-      "patch": "488d159c1b1001"
-    },
-    {
-      "rva": "0x66228d5",
-      "expected_out": "488d93008230ff",
-      "patch": "488d15d41a1001"
-    },
-    {
-      "rva": "0x66229c9",
-      "expected_out": "488d93db9025ff",
-      "patch": "488d15181a1001"
-    },
-    {
-      "rva": "0x6626182",
-      "expected_out": "488d935cfcd3fd",
-      "patch": "488d1517ec1001"
-    },
-    {
-      "rva": "0x66262c1",
-      "expected_out": "488d93a1f5d1fd",
-      "patch": "488d15d8ea1001"
-    },
-    {
-      "rva": "0x66347d7",
-      "expected_out": "488d97cc570efe",
-      "patch": "488d1562af1101"
-    },
-    {
-      "rva": "0x6634b6b",
-      "expected_out": "488d97ede71afe",
-      "patch": "488d15ceab1101"
-    },
-    {
-      "rva": "0x6635d6b",
-      "expected_out": "488d97c1b8cbff",
-      "patch": "488d157ec11101"
-    },
-    {
-      "rva": "0x664cc73",
-      "expected_out": "488d931e3958ff",
-      "patch": "488d1556151201"
-    },
-    {
-      "rva": "0x66516ab",
-      "expected_out": "488d93fef32dfe",
-      "patch": "488d151e3c1201"
-    },
-    {
-      "rva": "0x66c33ea",
-      "expected_out": "488d93cb4dc4fe",
-      "patch": "488d153f521801"
-    },
-    {
-      "rva": "0x66d151a",
-      "expected_out": "488d93411a30ff",
-      "patch": "488d15475f1a01"
-    },
-    {
-      "rva": "0x66d1c90",
-      "expected_out": "488d9386d6f6fd",
-      "patch": "488d15d9621a01"
-    },
-    {
-      "rva": "0x66dbcc4",
-      "expected_out": "488d935f90bfff",
-      "patch": "488d1595651b01"
-    },
-    {
-      "rva": "0x66dbe2a",
-      "expected_out": "488d935646a9ff",
-      "patch": "488d158f641b01"
-    },
-    {
-      "rva": "0x66dccba",
-      "expected_out": "488d977aaf9aff",
-      "patch": "488d15f7811b01"
-    },
-    {
-      "rva": "0x66e15c4",
-      "expected_out": "488d93f354ebff",
-      "patch": "488d15e5e81e01"
-    },
-    {
-      "rva": "0x66e75fc",
-      "expected_out": "488d972b72c0f9",
-      "patch": "488d154dda1e01"
-    },
-    {
-      "rva": "0x66e7794",
-      "expected_out": "488d93d93f5aff",
-      "patch": "488d1515ef1e01"
-    },
-    {
-      "rva": "0x66e87ba",
-      "expected_out": "488d934e06ddfe",
-      "patch": "488d15bff91e01"
-    },
-    {
-      "rva": "0x6708b77",
-      "expected_out": "488d932ceeb6fe",
-      "patch": "488d1502622001"
-    },
-    {
-      "rva": "0x670f444",
-      "expected_out": "488d932c2beeff",
-      "patch": "488d1565972001"
-    },
-    {
-      "rva": "0x6724c49",
-      "expected_out": "488d93263cedfe",
-      "patch": "488d1500992101"
-    },
-    {
-      "rva": "0x672d970",
-      "expected_out": "488d93fb1a49fe",
-      "patch": "488d1529e42101"
-    },
-    {
-      "rva": "0x672db1a",
-      "expected_out": "488d93236769fd",
-      "patch": "488d1577df2101"
-    },
-    {
-      "rva": "0x672dbcc",
-      "expected_out": "488d97b49348fd",
-      "patch": "488d150dde2101"
-    },
-    {
-      "rva": "0x672dd2d",
-      "expected_out": "488d93c1461ffa",
-      "patch": "488d154ce22101"
-    },
-    {
-      "rva": "0x672ef80",
-      "expected_out": "488d93823460fe",
-      "patch": "488d1571f02101"
-    },
-    {
-      "rva": "0x672fa80",
-      "expected_out": "488d9363774ffd",
-      "patch": "488d15b9e02101"
-    },
-    {
-      "rva": "0x672fb20",
-      "expected_out": "488d933a2546fd",
-      "patch": "488d15e1df2101"
-    },
-    {
-      "rva": "0x672fbc0",
-      "expected_out": "488d93fc652bfd",
-      "patch": "488d1591de2101"
-    },
-    {
-      "rva": "0x672fc60",
-      "expected_out": "488d935d061efd",
-      "patch": "488d15b1dd2101"
-    },
-    {
-      "rva": "0x672fd5c",
-      "expected_out": "488d93e41f35fd",
-      "patch": "488d1575dc2101"
-    },
-    {
-      "rva": "0x67307cb",
-      "expected_out": "488d9359a980fb",
-      "patch": "488d15aee22101"
-    },
-    {
-      "rva": "0x6730cc7",
-      "expected_out": "488d93bc20d0f8",
-      "patch": "488d15a2d92101"
-    },
-    {
-      "rva": "0x67342ed",
-      "expected_out": "488d93c57a6af2",
-      "patch": "488d15fcd92101"
-    },
-    {
-      "rva": "0x67345a7",
-      "expected_out": "488d93c5bb02f2",
-      "patch": "488d15a2d12101"
-    },
-    {
-      "rva": "0x67360ea",
-      "expected_out": "488d931c727ffb",
-      "patch": "488d15b7d92101"
-    },
-    {
-      "rva": "0x673617a",
-      "expected_out": "488d9387253afb",
-      "patch": "488d152fd82101"
-    },
-    {
-      "rva": "0x6738712",
-      "expected_out": "488d9355c2f0fd",
-      "patch": "488d1507592201"
-    },
-    {
-      "rva": "0x6739065",
-      "expected_out": "488d934babc7ff",
-      "patch": "488d15a4722201"
-    },
-    {
-      "rva": "0x673ac00",
-      "expected_out": "488d935ff921ef",
-      "patch": "488d15d1622201"
-    },
-    {
-      "rva": "0x673c705",
-      "expected_out": "488d936bb3baff",
-      "patch": "488d15b46c2201"
-    },
-    {
-      "rva": "0x673c825",
-      "expected_out": "488d93363eb6ff",
-      "patch": "488d15c4542101"
-    },
-    {
-      "rva": "0x673cd2d",
-      "expected_out": "488d93d625ddff",
-      "patch": "488d1544712201"
-    },
-    {
-      "rva": "0x673d330",
-      "expected_out": "488d9349dc2cff",
-      "patch": "488d15c9702201"
-    },
-    {
-      "rva": "0x673d3c0",
-      "expected_out": "488d935dc124ff",
-      "patch": "488d1539702201"
-    },
-    {
-      "rva": "0x673d450",
-      "expected_out": "488d9345bcc6fe",
-      "patch": "488d15a1702201"
-    },
-    {
-      "rva": "0x673d51a",
-      "expected_out": "488d937e962afd",
-      "patch": "488d15df6e2201"
-    },
-    {
-      "rva": "0x673e6da",
-      "expected_out": "488d93a1f5d1fd",
-      "patch": "488d15a7682201"
-    },
-    {
-      "rva": "0x673e851",
-      "expected_out": "488d9326ffb5fd",
-      "patch": "488d1568652201"
-    },
-    {
-      "rva": "0x674291d",
-      "expected_out": "488d93f2ccd1ff",
-      "patch": "488d15345f2201"
-    },
-    {
-      "rva": "0x6744afa",
-      "expected_out": "488d93971f41ff",
-      "patch": "488d15cf792201"
-    },
-    {
-      "rva": "0x6744be0",
-      "expected_out": "488d93eb141fff",
-      "patch": "488d1579792201"
-    },
-    {
-      "rva": "0x67476b3",
-      "expected_out": "488d939b803fff",
-      "patch": "488d15e66f2201"
-    },
-    {
-      "rva": "0x674ffa4",
-      "expected_out": "488d939af825ff",
-      "patch": "488d15a5df2201"
-    },
-    {
-      "rva": "0x6758641",
-      "expected_out": "488d93e6ea6eff",
-      "patch": "488d1540462301"
-    },
-    {
-      "rva": "0x6765347",
-      "expected_out": "488d934e84acff",
-      "patch": "488d159a7b2301"
-    },
-    {
-      "rva": "0x676f1e0",
-      "expected_out": "488d93feb6f6fc",
-      "patch": "488d15c1d82301"
-    },
-    {
-      "rva": "0x6778f8d",
-      "expected_out": "488d968ad5ccf1",
-      "patch": "488d152cbd2401"
-    },
-    {
-      "rva": "0x6779862",
-      "expected_out": "488d964e7b62e9",
-      "patch": "488d1597d92401"
-    },
-    {
-      "rva": "0x677c560",
-      "expected_out": "488d932dcfaef4",
-      "patch": "488d15990a2501"
-    },
-    {
-      "rva": "0x678206e",
-      "expected_out": "488d930cb14efa",
-      "patch": "488d158b802501"
-    },
-    {
-      "rva": "0x67822a2",
-      "expected_out": "488d939a8679f9",
-      "patch": "488d155f812501"
-    },
-    {
-      "rva": "0x6785538",
-      "expected_out": "488d9337c6cfff",
-      "patch": "488d1541dd2501"
-    },
-    {
-      "rva": "0x67a1386",
-      "expected_out": "488d936d451eff",
-      "patch": "488d15d3af2801"
-    },
-    {
-      "rva": "0x67abab8",
-      "expected_out": "488d9331d7cefe",
-      "patch": "488d1551e72901"
-    },
-    {
-      "rva": "0x67af3f2",
-      "expected_out": "488d97d497dafe",
-      "patch": "488d1507ba2901"
-    },
-    {
-      "rva": "0x67b1667",
-      "expected_out": "488d93c030b2ff",
-      "patch": "488d1512b92901"
-    },
-    {
-      "rva": "0x67ec2ca",
-      "expected_out": "488d93b93767ff",
-      "patch": "488d15cf1c2d01"
     }
   ]
 }
