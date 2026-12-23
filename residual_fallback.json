@@ -1,0 +1,3057 @@
+{
+  "schema": 1,
+  "ref_sha256": "4B11406AF1918F582F95C7567EE537C13C0E19E20703FE9946A001B4CCDA3191",
+  "expected_count": 610,
+  "entries": [
+    {
+      "rva": "0x798369",
+      "expected_out": "488d96cb5586fb",
+      "patch": "488d15f05bf206"
+    },
+    {
+      "rva": "0x8c785e",
+      "expected_out": "498d8ac6eefcff",
+      "patch": "488d0d232ae006"
+    },
+    {
+      "rva": "0x8cbc02",
+      "expected_out": "498d8a5881ffff",
+      "patch": "488d0d7fe6df06"
+    },
+    {
+      "rva": "0x989113",
+      "expected_out": "4881ea3298be01",
+      "patch": "488d15ae46e606"
+    },
+    {
+      "rva": "0x98913a",
+      "expected_out": "4881ea670dc301",
+      "patch": "488d159f46e606"
+    },
+    {
+      "rva": "0xaf3e74",
+      "expected_out": "498d937c19f9ff",
+      "patch": "488d15156cbe06"
+    },
+    {
+      "rva": "0xaf3e7b",
+      "expected_out": "498d8a0b3df2ff",
+      "patch": "488d0dba67be06"
+    },
+    {
+      "rva": "0xb0c25b",
+      "expected_out": "498d8a7f43fdff",
+      "patch": "488d0d2ea6bc06"
+    },
+    {
+      "rva": "0xf26bcc",
+      "expected_out": "498d923cbcf4ff",
+      "patch": "488d1565bb7d06"
+    },
+    {
+      "rva": "0xf581b8",
+      "expected_out": "4881c26752bcff",
+      "patch": "488d15b1b67a06"
+    },
+    {
+      "rva": "0x116bacf",
+      "expected_out": "498d8aeb3cffff",
+      "patch": "488d0d62615906"
+    },
+    {
+      "rva": "0x1495f07",
+      "expected_out": "498d9305defdff",
+      "patch": "488d1592fb2b06"
+    },
+    {
+      "rva": "0x1495f0e",
+      "expected_out": "498d8ac9d9f0ff",
+      "patch": "488d0d83822706"
+    },
+    {
+      "rva": "0x14a15e2",
+      "expected_out": "498d920bd3f5ff",
+      "patch": "488d1597392b06"
+    },
+    {
+      "rva": "0x14a1e70",
+      "expected_out": "498d92805af4ff",
+      "patch": "488d15a1312b06"
+    },
+    {
+      "rva": "0x164a83a",
+      "expected_out": "498d92fc36ffff",
+      "patch": "488d154f901106"
+    },
+    {
+      "rva": "0x164b3d6",
+      "expected_out": "498d8a5412faff",
+      "patch": "488d0db3b40806"
+    },
+    {
+      "rva": "0x16daa1a",
+      "expected_out": "498d8a2695f2ff",
+      "patch": "488d0d2f010806"
+    },
+    {
+      "rva": "0x16df183",
+      "expected_out": "498d8a4293f1ff",
+      "patch": "488d0dc6b90706"
+    },
+    {
+      "rva": "0x1792f4b",
+      "expected_out": "4881c10251cbff",
+      "patch": "488d0d6e24fe05"
+    },
+    {
+      "rva": "0x17d5ec2",
+      "expected_out": "498d922ca5fcff",
+      "patch": "488d155f21fa05"
+    },
+    {
+      "rva": "0x17dc293",
+      "expected_out": "498d8a7495f3ff",
+      "patch": "488d0dd6c2ee05"
+    },
+    {
+      "rva": "0x17e0f43",
+      "expected_out": "498d8a33dff7ff",
+      "patch": "488d0d2676ee05"
+    },
+    {
+      "rva": "0x17e30cf",
+      "expected_out": "498d8addeff4ff",
+      "patch": "488d0d9a54ee05"
+    },
+    {
+      "rva": "0x181750d",
+      "expected_out": "498d9302d6fbff",
+      "patch": "488d154c5ef605"
+    },
+    {
+      "rva": "0x1817514",
+      "expected_out": "498d8a28b8f3ff",
+      "patch": "488d0d5510eb05"
+    },
+    {
+      "rva": "0x18179fc",
+      "expected_out": "498d8aed79f3ff",
+      "patch": "488d0d6d0beb05"
+    },
+    {
+      "rva": "0x1899d4b",
+      "expected_out": "498d8ab426f3ff",
+      "patch": "488d0d1ee8e205"
+    },
+    {
+      "rva": "0x1914674",
+      "expected_out": "498d8a634cf6ff",
+      "patch": "488d0d21f6e605"
+    },
+    {
+      "rva": "0x1b20506",
+      "expected_out": "498d8afee6f8ff",
+      "patch": "488d0d6380ba05"
+    },
+    {
+      "rva": "0x1b3a019",
+      "expected_out": "498d9323f4fdff",
+      "patch": "488d15900fc605"
+    },
+    {
+      "rva": "0x1b3a020",
+      "expected_out": "498d8a2e4dfaff",
+      "patch": "488d0d49e5b805"
+    },
+    {
+      "rva": "0x1b3a4b9",
+      "expected_out": "498d9323f4fdff",
+      "patch": "488d15f00ac605"
+    },
+    {
+      "rva": "0x1b3a4c0",
+      "expected_out": "498d8a2e4dfaff",
+      "patch": "488d0da9e0b805"
+    },
+    {
+      "rva": "0x1b3a959",
+      "expected_out": "498d9323f4fdff",
+      "patch": "488d155006c605"
+    },
+    {
+      "rva": "0x1b3a960",
+      "expected_out": "498d8a2e4dfaff",
+      "patch": "488d0d09dcb805"
+    },
+    {
+      "rva": "0x1b3adf9",
+      "expected_out": "498d9323f4fdff",
+      "patch": "488d15b001c605"
+    },
+    {
+      "rva": "0x1b3ae00",
+      "expected_out": "498d8a2e4dfaff",
+      "patch": "488d0d69d7b805"
+    },
+    {
+      "rva": "0x1b3b299",
+      "expected_out": "498d9323f4fdff",
+      "patch": "488d1510fdc505"
+    },
+    {
+      "rva": "0x1b3b2a0",
+      "expected_out": "498d8a2e4dfaff",
+      "patch": "488d0dc9d2b805"
+    },
+    {
+      "rva": "0x1b3b739",
+      "expected_out": "498d9323f4fdff",
+      "patch": "488d1570f8c505"
+    },
+    {
+      "rva": "0x1b3b740",
+      "expected_out": "498d8a2e4dfaff",
+      "patch": "488d0d29ceb805"
+    },
+    {
+      "rva": "0x1b4dfa9",
+      "expected_out": "498d9323f4fdff",
+      "patch": "488d1500d0c405"
+    },
+    {
+      "rva": "0x1b4dfb0",
+      "expected_out": "498d8a2e4dfaff",
+      "patch": "488d0db9a5b705"
+    },
+    {
+      "rva": "0x1b60a93",
+      "expected_out": "498d8af1bff5ff",
+      "patch": "488d0dd67ab605"
+    },
+    {
+      "rva": "0x1b617f0",
+      "expected_out": "498d8ac2f9f5ff",
+      "patch": "488d0d796db605"
+    },
+    {
+      "rva": "0x1c1ff23",
+      "expected_out": "4881e93be63500",
+      "patch": "488d0dc619b805"
+    },
+    {
+      "rva": "0x1c2b01c",
+      "expected_out": "498d8a64eafaff",
+      "patch": "488d0d654eb705"
+    },
+    {
+      "rva": "0x1cbe2d9",
+      "expected_out": "498d9323f4fdff",
+      "patch": "488d15d0ccad05"
+    },
+    {
+      "rva": "0x1cbe2e0",
+      "expected_out": "498d8a2e4dfaff",
+      "patch": "488d0d89a2a005"
+    },
+    {
+      "rva": "0x1cc4a09",
+      "expected_out": "498d9323f4fdff",
+      "patch": "488d15a065ad05"
+    },
+    {
+      "rva": "0x1cc4a10",
+      "expected_out": "498d8a2e4dfaff",
+      "patch": "488d0d593ba005"
+    },
+    {
+      "rva": "0x1cd0799",
+      "expected_out": "498d9323f4fdff",
+      "patch": "488d1510a8ac05"
+    },
+    {
+      "rva": "0x1cd07a0",
+      "expected_out": "498d8a2e4dfaff",
+      "patch": "488d0dc97d9f05"
+    },
+    {
+      "rva": "0x1cd0d89",
+      "expected_out": "498d9323f4fdff",
+      "patch": "488d1520a2ac05"
+    },
+    {
+      "rva": "0x1cd0d90",
+      "expected_out": "498d8a2e4dfaff",
+      "patch": "488d0dd9779f05"
+    },
+    {
+      "rva": "0x1cdb559",
+      "expected_out": "498d9323f4fdff",
+      "patch": "488d1550faab05"
+    },
+    {
+      "rva": "0x1cdb560",
+      "expected_out": "498d8a2e4dfaff",
+      "patch": "488d0d09d09e05"
+    },
+    {
+      "rva": "0x1cdbb49",
+      "expected_out": "498d9323f4fdff",
+      "patch": "488d1560f4ab05"
+    },
+    {
+      "rva": "0x1cdbb50",
+      "expected_out": "498d8a2e4dfaff",
+      "patch": "488d0d19ca9e05"
+    },
+    {
+      "rva": "0x1ce0cc9",
+      "expected_out": "498d9323f4fdff",
+      "patch": "488d15e0a2ab05"
+    },
+    {
+      "rva": "0x1ce0cd0",
+      "expected_out": "498d8a2e4dfaff",
+      "patch": "488d0d99789e05"
+    },
+    {
+      "rva": "0x1ce7489",
+      "expected_out": "498d9323f4fdff",
+      "patch": "488d15203bab05"
+    },
+    {
+      "rva": "0x1ce7490",
+      "expected_out": "498d8a2e4dfaff",
+      "patch": "488d0dd9109e05"
+    },
+    {
+      "rva": "0x1ceb5d9",
+      "expected_out": "498d9323f4fdff",
+      "patch": "488d15d0f9aa05"
+    },
+    {
+      "rva": "0x1ceb5e0",
+      "expected_out": "498d8a2e4dfaff",
+      "patch": "488d0d89cf9d05"
+    },
+    {
+      "rva": "0x1cf1bb9",
+      "expected_out": "498d9323f4fdff",
+      "patch": "488d15f093aa05"
+    },
+    {
+      "rva": "0x1cf1bc0",
+      "expected_out": "498d8a2e4dfaff",
+      "patch": "488d0da9699d05"
+    },
+    {
+      "rva": "0x1d137d8",
+      "expected_out": "498d8ab174f1ff",
+      "patch": "488d0df1eea605"
+    },
+    {
+      "rva": "0x1d3ada0",
+      "expected_out": "4881c6ac4bbaff",
+      "patch": "488d357122a705"
+    },
+    {
+      "rva": "0x1e76e35",
+      "expected_out": "498d9260e0f8ff",
+      "patch": "488d155c3f9405"
+    },
+    {
+      "rva": "0x1e819a8",
+      "expected_out": "4881c29f73f2f7",
+      "patch": "488d15518f9305"
+    },
+    {
+      "rva": "0x1eec62e",
+      "expected_out": "4881c1453a96ff",
+      "patch": "488d0d2b088d05"
+    },
+    {
+      "rva": "0x1f63500",
+      "expected_out": "4881eac4cee700",
+      "patch": "488d15b1a28805"
+    },
+    {
+      "rva": "0x1f68e9a",
+      "expected_out": "4881ea1f3f4100",
+      "patch": "488d15972b8805"
+    },
+    {
+      "rva": "0x1f80b68",
+      "expected_out": "4981e8954c4500",
+      "patch": "4c8d056dce7405"
+    },
+    {
+      "rva": "0x1f8189c",
+      "expected_out": "4981e8be9e4e00",
+      "patch": "4c8d0539c17405"
+    },
+    {
+      "rva": "0x1f825a5",
+      "expected_out": "4981e8ae1a5500",
+      "patch": "4c8d0530b47405"
+    },
+    {
+      "rva": "0x1f99ea2",
+      "expected_out": "4881eac4cee700",
+      "patch": "488d150f398505"
+    },
+    {
+      "rva": "0x1f9a920",
+      "expected_out": "4881eac4cee700",
+      "patch": "488d15912e8505"
+    },
+    {
+      "rva": "0x1fba35a",
+      "expected_out": "4881ea3298be01",
+      "patch": "488d1567348305"
+    },
+    {
+      "rva": "0x1fba37b",
+      "expected_out": "4881ea670dc301",
+      "patch": "488d155e348305"
+    },
+    {
+      "rva": "0x1fbb34b",
+      "expected_out": "4881ea3298be01",
+      "patch": "488d1576248305"
+    },
+    {
+      "rva": "0x1fbb372",
+      "expected_out": "4881ea670dc301",
+      "patch": "488d1567248305"
+    },
+    {
+      "rva": "0x1fe0ad4",
+      "expected_out": "4881eac4cee700",
+      "patch": "488d15ddcc8005"
+    },
+    {
+      "rva": "0x1fe0b2a",
+      "expected_out": "4881ea670dc301",
+      "patch": "488d15afcc8005"
+    },
+    {
+      "rva": "0x1fe0b75",
+      "expected_out": "4881ea3298be01",
+      "patch": "488d154ccc8005"
+    },
+    {
+      "rva": "0x1fe20cc",
+      "expected_out": "4881eac4cee700",
+      "patch": "488d15e5b68005"
+    },
+    {
+      "rva": "0x1fe2122",
+      "expected_out": "4881ea670dc301",
+      "patch": "488d15b7b68005"
+    },
+    {
+      "rva": "0x1fe216d",
+      "expected_out": "4881ea3298be01",
+      "patch": "488d1554b68005"
+    },
+    {
+      "rva": "0x1fe84d3",
+      "expected_out": "4881ea3298be01",
+      "patch": "488d15ee528005"
+    },
+    {
+      "rva": "0x1fe84fa",
+      "expected_out": "4881ea670dc301",
+      "patch": "488d15df528005"
+    },
+    {
+      "rva": "0x1fe94d3",
+      "expected_out": "4881ea3298be01",
+      "patch": "488d15ee428005"
+    },
+    {
+      "rva": "0x1fe94fa",
+      "expected_out": "4881ea670dc301",
+      "patch": "488d15df428005"
+    },
+    {
+      "rva": "0x1ff544b",
+      "expected_out": "4881ea6f51f000",
+      "patch": "488d1566837f05"
+    },
+    {
+      "rva": "0x1ff9123",
+      "expected_out": "498d8a1a29feff",
+      "patch": "488d0de6b67c05"
+    },
+    {
+      "rva": "0x1ffa6ad",
+      "expected_out": "498d8ab0cff4ff",
+      "patch": "488d0d5ca17c05"
+    },
+    {
+      "rva": "0x1ffb010",
+      "expected_out": "498d8ab6bdf6ff",
+      "patch": "488d0df9977c05"
+    },
+    {
+      "rva": "0x1ffc108",
+      "expected_out": "498d8afdbefbff",
+      "patch": "488d0d01877c05"
+    },
+    {
+      "rva": "0x1ffc806",
+      "expected_out": "498d8a6287f3ff",
+      "patch": "488d0d03807c05"
+    },
+    {
+      "rva": "0x1ffd3f8",
+      "expected_out": "498d8ad9c9f7ff",
+      "patch": "488d0d11747c05"
+    },
+    {
+      "rva": "0x1fff5da",
+      "expected_out": "498d8ab0cff4ff",
+      "patch": "488d0d2f527c05"
+    },
+    {
+      "rva": "0x1fffebf",
+      "expected_out": "498d8ab6bdf6ff",
+      "patch": "488d0d4a497c05"
+    },
+    {
+      "rva": "0x204356b",
+      "expected_out": "488d93df361dfd",
+      "patch": "488d157e3c7805"
+    },
+    {
+      "rva": "0x206e41e",
+      "expected_out": "498d8a01f1f0ff",
+      "patch": "488d0d5f016905"
+    },
+    {
+      "rva": "0x207d9fe",
+      "expected_out": "498d936106f8ff",
+      "patch": "488d1593b37405"
+    },
+    {
+      "rva": "0x207da05",
+      "expected_out": "498d8a2b17f3ff",
+      "patch": "488d0d780b6805"
+    },
+    {
+      "rva": "0x209a3fe",
+      "expected_out": "4881ea37449f00",
+      "patch": "488d1513347505"
+    },
+    {
+      "rva": "0x20aa02d",
+      "expected_out": "498d932b42f3ff",
+      "patch": "488d15b0536905"
+    },
+    {
+      "rva": "0x20aa034",
+      "expected_out": "498d8a6567feff",
+      "patch": "488d0dd5cf6705"
+    },
+    {
+      "rva": "0x20b8e81",
+      "expected_out": "4881ea3298be01",
+      "patch": "488d1540497305"
+    },
+    {
+      "rva": "0x20b8ea8",
+      "expected_out": "4881ea670dc301",
+      "patch": "488d1531497305"
+    },
+    {
+      "rva": "0x20b9831",
+      "expected_out": "4881ea3298be01",
+      "patch": "488d15903f7305"
+    },
+    {
+      "rva": "0x20b9858",
+      "expected_out": "4881ea670dc301",
+      "patch": "488d15813f7305"
+    },
+    {
+      "rva": "0x20ba1e1",
+      "expected_out": "4881ea3298be01",
+      "patch": "488d15e0357305"
+    },
+    {
+      "rva": "0x20ba208",
+      "expected_out": "4881ea670dc301",
+      "patch": "488d15d1357305"
+    },
+    {
+      "rva": "0x20c46fc",
+      "expected_out": "4881ea3298be01",
+      "patch": "488d15c5907205"
+    },
+    {
+      "rva": "0x20c471d",
+      "expected_out": "4881ea670dc301",
+      "patch": "488d15bc907205"
+    },
+    {
+      "rva": "0x20ccddc",
+      "expected_out": "4881ea3298be01",
+      "patch": "488d15e5097205"
+    },
+    {
+      "rva": "0x20ccdfd",
+      "expected_out": "4881ea670dc301",
+      "patch": "488d15dc097205"
+    },
+    {
+      "rva": "0x210e490",
+      "expected_out": "4881eac4cee700",
+      "patch": "488d1521f36d05"
+    },
+    {
+      "rva": "0x2110643",
+      "expected_out": "4881ea670dc301",
+      "patch": "488d1596d16d05"
+    },
+    {
+      "rva": "0x211068e",
+      "expected_out": "4881ea3298be01",
+      "patch": "488d1533d16d05"
+    },
+    {
+      "rva": "0x2111f26",
+      "expected_out": "498d8abd76f7ff",
+      "patch": "488d0d57c65e05"
+    },
+    {
+      "rva": "0x211325e",
+      "expected_out": "498d8afdf2f9ff",
+      "patch": "488d0d1fb35e05"
+    },
+    {
+      "rva": "0x2123e59",
+      "expected_out": "498d8a0888f4ff",
+      "patch": "488d0d24a75d05"
+    },
+    {
+      "rva": "0x2124e4e",
+      "expected_out": "498d8aaa37f2ff",
+      "patch": "488d0d2f975d05"
+    },
+    {
+      "rva": "0x2182b5b",
+      "expected_out": "4881ea6f51f000",
+      "patch": "488d1556ac6605"
+    },
+    {
+      "rva": "0x2184f0a",
+      "expected_out": "4881ea6f51f000",
+      "patch": "488d15a7886605"
+    },
+    {
+      "rva": "0x2184f31",
+      "expected_out": "4881ea6f51f000",
+      "patch": "488d1580886605"
+    },
+    {
+      "rva": "0x21aa3ad",
+      "expected_out": "488b842490000000",
+      "patch": "488d052478620590"
+    },
+    {
+      "rva": "0x21aa3b5",
+      "expected_out": "482dae0b0300",
+      "patch": "909090909090"
+    },
+    {
+      "rva": "0x21aa3d7",
+      "expected_out": "488b842490000000",
+      "patch": "488d056208000090"
+    },
+    {
+      "rva": "0x21aa3df",
+      "expected_out": "482d18ca0100",
+      "patch": "909090909090"
+    },
+    {
+      "rva": "0x21aa425",
+      "expected_out": "488b842490000000",
+      "patch": "488d05540d000090"
+    },
+    {
+      "rva": "0x21aa42d",
+      "expected_out": "482dd4520400",
+      "patch": "909090909090"
+    },
+    {
+      "rva": "0x21aa473",
+      "expected_out": "488b842490000000",
+      "patch": "488d05261a000090"
+    },
+    {
+      "rva": "0x21aa47b",
+      "expected_out": "482dcc670800",
+      "patch": "909090909090"
+    },
+    {
+      "rva": "0x21aa4c1",
+      "expected_out": "488b842490000000",
+      "patch": "488d05b81e000090"
+    },
+    {
+      "rva": "0x21aa4c9",
+      "expected_out": "482d52c90200",
+      "patch": "909090909090"
+    },
+    {
+      "rva": "0x21aa50f",
+      "expected_out": "488b842490000000",
+      "patch": "488d057a23000090"
+    },
+    {
+      "rva": "0x21aa517",
+      "expected_out": "482d7a390800",
+      "patch": "909090909090"
+    },
+    {
+      "rva": "0x21aa55d",
+      "expected_out": "488b842490000000",
+      "patch": "488d052c26000090"
+    },
+    {
+      "rva": "0x21aa565",
+      "expected_out": "482d3f690d00",
+      "patch": "909090909090"
+    },
+    {
+      "rva": "0x21aa5ab",
+      "expected_out": "488b842490000000",
+      "patch": "488d056e28000090"
+    },
+    {
+      "rva": "0x21aa5b3",
+      "expected_out": "482d9f2d0800",
+      "patch": "909090909090"
+    },
+    {
+      "rva": "0x21abdcf",
+      "expected_out": "4881ea7e8e6800",
+      "patch": "488d15e25f6205"
+    },
+    {
+      "rva": "0x21abe35",
+      "expected_out": "4981e845b86500",
+      "patch": "4c8d0514606205"
+    },
+    {
+      "rva": "0x24b688d",
+      "expected_out": "4881ea14222f01",
+      "patch": "488d15246f3305"
+    },
+    {
+      "rva": "0x24b68b4",
+      "expected_out": "4881ea0eb1fd00",
+      "patch": "488d15fd6e3305"
+    },
+    {
+      "rva": "0x24c32fb",
+      "expected_out": "4881ea86506500",
+      "patch": "488d153e9c3005"
+    },
+    {
+      "rva": "0x24c3330",
+      "expected_out": "4881ea51db6000",
+      "patch": "488d15a9843205"
+    },
+    {
+      "rva": "0x24c5182",
+      "expected_out": "4881ea2ef62702",
+      "patch": "488d1527663205"
+    },
+    {
+      "rva": "0x24cb9e7",
+      "expected_out": "4881ea86506500",
+      "patch": "488d1552153005"
+    },
+    {
+      "rva": "0x24cba1c",
+      "expected_out": "4881ea51db6000",
+      "patch": "488d15bdfd3105"
+    },
+    {
+      "rva": "0x24d4da0",
+      "expected_out": "4881ea86506500",
+      "patch": "488d1599812f05"
+    },
+    {
+      "rva": "0x24d4dd5",
+      "expected_out": "4881ea51db6000",
+      "patch": "488d15046a3105"
+    },
+    {
+      "rva": "0x24d9626",
+      "expected_out": "4881ea6f51f000",
+      "patch": "488d158b413105"
+    },
+    {
+      "rva": "0x24de580",
+      "expected_out": "4881ea2a58f200",
+      "patch": "488d1579d43005"
+    },
+    {
+      "rva": "0x24dff72",
+      "expected_out": "4881ea0eb1fd00",
+      "patch": "488d153fd83005"
+    },
+    {
+      "rva": "0x24ee876",
+      "expected_out": "4881ea86506500",
+      "patch": "488d15c3e62d05"
+    },
+    {
+      "rva": "0x24ee89d",
+      "expected_out": "4881ea51db6000",
+      "patch": "488d153ccf2f05"
+    },
+    {
+      "rva": "0x24ef9bb",
+      "expected_out": "4881ea86506500",
+      "patch": "488d157ed52d05"
+    },
+    {
+      "rva": "0x24ef9e2",
+      "expected_out": "4881ea51db6000",
+      "patch": "488d15f7bd2f05"
+    },
+    {
+      "rva": "0x24efa57",
+      "expected_out": "4881ea37449f00",
+      "patch": "488d15badd2f05"
+    },
+    {
+      "rva": "0x24f10f1",
+      "expected_out": "4881ea8e126200",
+      "patch": "488d15e0af2f05"
+    },
+    {
+      "rva": "0x24f1d24",
+      "expected_out": "4981e825b07200",
+      "patch": "4c8d05d5a32f05"
+    },
+    {
+      "rva": "0x24f1d54",
+      "expected_out": "4881ea14222f01",
+      "patch": "488d155dba2f05"
+    },
+    {
+      "rva": "0x24f1d7b",
+      "expected_out": "4881ea0eb1fd00",
+      "patch": "488d1536ba2f05"
+    },
+    {
+      "rva": "0x24f1e0b",
+      "expected_out": "4881ea98a3f900",
+      "patch": "488d15a6b92f05"
+    },
+    {
+      "rva": "0x24f1e37",
+      "expected_out": "4981e8a37f7300",
+      "patch": "4c8d05e2a22f05"
+    },
+    {
+      "rva": "0x24f2064",
+      "expected_out": "4881eac40f8000",
+      "patch": "488d15cda02f05"
+    },
+    {
+      "rva": "0x24f2fb9",
+      "expected_out": "4881eac4cee700",
+      "patch": "488d15f8a72f05"
+    },
+    {
+      "rva": "0x24f3504",
+      "expected_out": "4881ea88609800",
+      "patch": "488d15658c2f05"
+    },
+    {
+      "rva": "0x24f45ce",
+      "expected_out": "4881eafc1cd100",
+      "patch": "488d15637a2f05"
+    },
+    {
+      "rva": "0x24f45ef",
+      "expected_out": "4881eacee1af00",
+      "patch": "488d15227a2f05"
+    },
+    {
+      "rva": "0x24f4610",
+      "expected_out": "4881eacee1af00",
+      "patch": "488d15017a2f05"
+    },
+    {
+      "rva": "0x24f4631",
+      "expected_out": "4881eacee1af00",
+      "patch": "488d15e0792f05"
+    },
+    {
+      "rva": "0x24f4652",
+      "expected_out": "4881eacee1af00",
+      "patch": "488d15bf792f05"
+    },
+    {
+      "rva": "0x24f4f18",
+      "expected_out": "4981e80106e900",
+      "patch": "4c8d0541712f05"
+    },
+    {
+      "rva": "0x24f4f51",
+      "expected_out": "4881eac4cee700",
+      "patch": "488d1560882f05"
+    },
+    {
+      "rva": "0x24f4f90",
+      "expected_out": "4881eac4cee700",
+      "patch": "488d1521882f05"
+    },
+    {
+      "rva": "0x24f5724",
+      "expected_out": "4881ea131c4600",
+      "patch": "488d1525632f05"
+    },
+    {
+      "rva": "0x24f574a",
+      "expected_out": "4981e8dd9cf700",
+      "patch": "4c8d0527692f05"
+    },
+    {
+      "rva": "0x25042b0",
+      "expected_out": "4881eaf3912201",
+      "patch": "488d15f9952e05"
+    },
+    {
+      "rva": "0x25042d5",
+      "expected_out": "4881eaf3912201",
+      "patch": "488d15d4952e05"
+    },
+    {
+      "rva": "0x2504376",
+      "expected_out": "4881ea51db6000",
+      "patch": "488d1563742e05"
+    },
+    {
+      "rva": "0x25043c8",
+      "expected_out": "4881ea51db6000",
+      "patch": "488d1511742e05"
+    },
+    {
+      "rva": "0x250446e",
+      "expected_out": "4881ea1c25c400",
+      "patch": "488d1573892e05"
+    },
+    {
+      "rva": "0x25044c0",
+      "expected_out": "4981e8f7f22001",
+      "patch": "4c8d05d9932e05"
+    },
+    {
+      "rva": "0x25044e5",
+      "expected_out": "4981e8f7f22001",
+      "patch": "4c8d05b4932e05"
+    },
+    {
+      "rva": "0x250450a",
+      "expected_out": "4881eac4cee700",
+      "patch": "488d15a7922e05"
+    },
+    {
+      "rva": "0x250452f",
+      "expected_out": "4881ea6f51f000",
+      "patch": "488d1582922e05"
+    },
+    {
+      "rva": "0x2504554",
+      "expected_out": "4881ea0eb1fd00",
+      "patch": "488d155d922e05"
+    },
+    {
+      "rva": "0x2504579",
+      "expected_out": "4881ea98a3f900",
+      "patch": "488d1538922e05"
+    },
+    {
+      "rva": "0x250459e",
+      "expected_out": "4881ea14222f01",
+      "patch": "488d1513922e05"
+    },
+    {
+      "rva": "0x25045c3",
+      "expected_out": "4881ea51db6000",
+      "patch": "488d1516722e05"
+    },
+    {
+      "rva": "0x250461a",
+      "expected_out": "4981e8bc042904",
+      "patch": "4c8d05dbb72105"
+    },
+    {
+      "rva": "0x250469d",
+      "expected_out": "4881ea51db6000",
+      "patch": "488d153c712e05"
+    },
+    {
+      "rva": "0x25046f4",
+      "expected_out": "4981e806e73e04",
+      "patch": "4c8d0501b72105"
+    },
+    {
+      "rva": "0x25047a6",
+      "expected_out": "4881ea51db6000",
+      "patch": "488d1533702e05"
+    },
+    {
+      "rva": "0x2504842",
+      "expected_out": "4881ea42512d06",
+      "patch": "488d15976c2e05"
+    },
+    {
+      "rva": "0x2504867",
+      "expected_out": "4881ea67423806",
+      "patch": "488d15f26b2e05"
+    },
+    {
+      "rva": "0x250488c",
+      "expected_out": "4881eae9723706",
+      "patch": "488d15156c2e05"
+    },
+    {
+      "rva": "0x25048b1",
+      "expected_out": "4981e88bab2906",
+      "patch": "4c8d05586c2e05"
+    },
+    {
+      "rva": "0x25048d9",
+      "expected_out": "4981e8d0a42706",
+      "patch": "4c8d05506c2e05"
+    },
+    {
+      "rva": "0x25048fe",
+      "expected_out": "4881ea43d94606",
+      "patch": "488d15fb6a2e05"
+    },
+    {
+      "rva": "0x2504923",
+      "expected_out": "4981e8c96a4406",
+      "patch": "4c8d051e6b2e05"
+    },
+    {
+      "rva": "0x250494b",
+      "expected_out": "4981e80e644206",
+      "patch": "4c8d05f66a2e05"
+    },
+    {
+      "rva": "0x2511000",
+      "expected_out": "4881ea51db6000",
+      "patch": "488d15d9a72d05"
+    },
+    {
+      "rva": "0x2511052",
+      "expected_out": "4881ea51db6000",
+      "patch": "488d1587a72d05"
+    },
+    {
+      "rva": "0x25110f8",
+      "expected_out": "4881ea1c25c400",
+      "patch": "488d15e9bc2d05"
+    },
+    {
+      "rva": "0x251114a",
+      "expected_out": "4881eaf3912201",
+      "patch": "488d155fc72d05"
+    },
+    {
+      "rva": "0x251116f",
+      "expected_out": "4981e8f7f22001",
+      "patch": "4c8d052ac72d05"
+    },
+    {
+      "rva": "0x2511194",
+      "expected_out": "4881eaf3912201",
+      "patch": "488d1515c72d05"
+    },
+    {
+      "rva": "0x25111b9",
+      "expected_out": "4981e8f7f22001",
+      "patch": "4c8d05e0c62d05"
+    },
+    {
+      "rva": "0x25111de",
+      "expected_out": "4881eac4cee700",
+      "patch": "488d15d3c52d05"
+    },
+    {
+      "rva": "0x2511203",
+      "expected_out": "4881ea6f51f000",
+      "patch": "488d15aec52d05"
+    },
+    {
+      "rva": "0x2511228",
+      "expected_out": "4881ea0eb1fd00",
+      "patch": "488d1589c52d05"
+    },
+    {
+      "rva": "0x251124d",
+      "expected_out": "4881ea98a3f900",
+      "patch": "488d1564c52d05"
+    },
+    {
+      "rva": "0x2511272",
+      "expected_out": "4881ea14222f01",
+      "patch": "488d153fc52d05"
+    },
+    {
+      "rva": "0x2511297",
+      "expected_out": "4881ea51db6000",
+      "patch": "488d1542a52d05"
+    },
+    {
+      "rva": "0x25112ee",
+      "expected_out": "4981e8bc042904",
+      "patch": "4c8d0507eb2005"
+    },
+    {
+      "rva": "0x2511371",
+      "expected_out": "4881ea51db6000",
+      "patch": "488d1568a42d05"
+    },
+    {
+      "rva": "0x25113c8",
+      "expected_out": "4981e806e73e04",
+      "patch": "4c8d052dea2005"
+    },
+    {
+      "rva": "0x251147a",
+      "expected_out": "4881ea51db6000",
+      "patch": "488d155fa32d05"
+    },
+    {
+      "rva": "0x2511516",
+      "expected_out": "4881ea42512d06",
+      "patch": "488d15c39f2d05"
+    },
+    {
+      "rva": "0x251153b",
+      "expected_out": "4881ea67423806",
+      "patch": "488d151e9f2d05"
+    },
+    {
+      "rva": "0x2511560",
+      "expected_out": "4881eae9723706",
+      "patch": "488d15419f2d05"
+    },
+    {
+      "rva": "0x2511585",
+      "expected_out": "4981e88bab2906",
+      "patch": "4c8d05849f2d05"
+    },
+    {
+      "rva": "0x25115ad",
+      "expected_out": "4981e8d0a42706",
+      "patch": "4c8d057c9f2d05"
+    },
+    {
+      "rva": "0x25115d2",
+      "expected_out": "4881ea43d94606",
+      "patch": "488d15279e2d05"
+    },
+    {
+      "rva": "0x25115f7",
+      "expected_out": "4981e8c96a4406",
+      "patch": "4c8d054a9e2d05"
+    },
+    {
+      "rva": "0x251161f",
+      "expected_out": "4981e80e644206",
+      "patch": "4c8d05229e2d05"
+    },
+    {
+      "rva": "0x251384e",
+      "expected_out": "4881ea47093100",
+      "patch": "488d15f3de2b05"
+    },
+    {
+      "rva": "0x251388b",
+      "expected_out": "4981e8c9393000",
+      "patch": "4c8d0546df2b05"
+    },
+    {
+      "rva": "0x25138b5",
+      "expected_out": "4981e84b6a2f00",
+      "patch": "4c8d05fcde2b05"
+    },
+    {
+      "rva": "0x2513d09",
+      "expected_out": "4881ea131c4600",
+      "patch": "488d15407d2d05"
+    },
+    {
+      "rva": "0x251496d",
+      "expected_out": "4881ea3298be01",
+      "patch": "488d15548e2d05"
+    },
+    {
+      "rva": "0x251498e",
+      "expected_out": "4881ea670dc301",
+      "patch": "488d154b8e2d05"
+    },
+    {
+      "rva": "0x25149d3",
+      "expected_out": "4881ea131c4600",
+      "patch": "488d1576702d05"
+    },
+    {
+      "rva": "0x25149fa",
+      "expected_out": "4881ea131c4600",
+      "patch": "488d154f702d05"
+    },
+    {
+      "rva": "0x25165f9",
+      "expected_out": "4881ea37449f00",
+      "patch": "488d1518722d05"
+    },
+    {
+      "rva": "0x2517bb6",
+      "expected_out": "4981e88cc19600",
+      "patch": "4c8d05f3462d05"
+    },
+    {
+      "rva": "0x251d00e",
+      "expected_out": "4981e87bf61b00",
+      "patch": "4c8d05b3f32c05"
+    },
+    {
+      "rva": "0x251d081",
+      "expected_out": "4981e83a5e1c00",
+      "patch": "4c8d0560f32c05"
+    },
+    {
+      "rva": "0x251e344",
+      "expected_out": "4881ea304b5400",
+      "patch": "488d153de02c05"
+    },
+    {
+      "rva": "0x251e58e",
+      "expected_out": "4881eafc5d6900",
+      "patch": "488d15abdd2c05"
+    },
+    {
+      "rva": "0x25224c7",
+      "expected_out": "4881ea60d74000",
+      "patch": "488d15ea9f2c05"
+    },
+    {
+      "rva": "0x2522bb1",
+      "expected_out": "4981e8a6585800",
+      "patch": "4c8d05a8982c05"
+    },
+    {
+      "rva": "0x2524fbe",
+      "expected_out": "4881ea1eb72700",
+      "patch": "488d15e3792c05"
+    },
+    {
+      "rva": "0x2525252",
+      "expected_out": "4881ea1f3f4100",
+      "patch": "488d15df672c05"
+    },
+    {
+      "rva": "0x2525d1b",
+      "expected_out": "4881eaaab95600",
+      "patch": "488d156e6b2c05"
+    },
+    {
+      "rva": "0x2525d3d",
+      "expected_out": "4881eae9008b00",
+      "patch": "488d15ac6b2c05"
+    },
+    {
+      "rva": "0x2525d5f",
+      "expected_out": "4881ea55fbc600",
+      "patch": "488d15ea6b2c05"
+    },
+    {
+      "rva": "0x2525d81",
+      "expected_out": "4881ea34ac5200",
+      "patch": "488d15506c2c05"
+    },
+    {
+      "rva": "0x25277c2",
+      "expected_out": "4881ea1f3f4100",
+      "patch": "488d156f422c05"
+    },
+    {
+      "rva": "0x25277f0",
+      "expected_out": "4881ea1f3f4100",
+      "patch": "488d1541422c05"
+    },
+    {
+      "rva": "0x2527bd4",
+      "expected_out": "4881ea1f3f4100",
+      "patch": "488d155d3e2c05"
+    },
+    {
+      "rva": "0x25281ad",
+      "expected_out": "4881eaf0b83d01",
+      "patch": "488d1554462c05"
+    },
+    {
+      "rva": "0x2529de4",
+      "expected_out": "4981e8bd536c01",
+      "patch": "4c8d05852a2c05"
+    },
+    {
+      "rva": "0x252a463",
+      "expected_out": "4881ea3be2d401",
+      "patch": "488d159e222c05"
+    },
+    {
+      "rva": "0x252d653",
+      "expected_out": "4881eac4cee700",
+      "patch": "488d155e012c05"
+    },
+    {
+      "rva": "0x252da1c",
+      "expected_out": "4881eaad4d4202",
+      "patch": "488d1575ed2b05"
+    },
+    {
+      "rva": "0x252e44a",
+      "expected_out": "4981e8408a5402",
+      "patch": "4c8d055fe12b05"
+    },
+    {
+      "rva": "0x252e476",
+      "expected_out": "4981e8f72f5802",
+      "patch": "4c8d055be12b05"
+    },
+    {
+      "rva": "0x252e49e",
+      "expected_out": "4981e8abfc7602",
+      "patch": "4c8d0563e12b05"
+    },
+    {
+      "rva": "0x252e4c6",
+      "expected_out": "4981e862a27a02",
+      "patch": "4c8d0553e12b05"
+    },
+    {
+      "rva": "0x252e4ee",
+      "expected_out": "4981e84a5c8402",
+      "patch": "4c8d0543e12b05"
+    },
+    {
+      "rva": "0x252e516",
+      "expected_out": "4981e8c0698802",
+      "patch": "4c8d053be12b05"
+    },
+    {
+      "rva": "0x252e73e",
+      "expected_out": "4981e8408a5402",
+      "patch": "4c8d056bde2b05"
+    },
+    {
+      "rva": "0x252e766",
+      "expected_out": "4981e8f72f5802",
+      "patch": "4c8d056bde2b05"
+    },
+    {
+      "rva": "0x252e78c",
+      "expected_out": "4981e857079902",
+      "patch": "4c8d056ddd2b05"
+    },
+    {
+      "rva": "0x2530c8c",
+      "expected_out": "4981e8408a5402",
+      "patch": "4c8d051db92b05"
+    },
+    {
+      "rva": "0x2530cb8",
+      "expected_out": "4981e8f72f5802",
+      "patch": "4c8d0519b92b05"
+    },
+    {
+      "rva": "0x2530ce2",
+      "expected_out": "4981e8715dc202",
+      "patch": "4c8d055fb82b05"
+    },
+    {
+      "rva": "0x2530d6d",
+      "expected_out": "4981e8699bc502",
+      "patch": "4c8d0504b82b05"
+    },
+    {
+      "rva": "0x2530d99",
+      "expected_out": "4881ea1f3f4100",
+      "patch": "488d1598ac2b05"
+    },
+    {
+      "rva": "0x2530dc3",
+      "expected_out": "4981e8dabfb102",
+      "patch": "4c8d057eb72b05"
+    },
+    {
+      "rva": "0x2537654",
+      "expected_out": "4981e847c89800",
+      "patch": "4c8d0575771e05"
+    },
+    {
+      "rva": "0x2537680",
+      "expected_out": "4981e806309900",
+      "patch": "4c8d0549771e05"
+    },
+    {
+      "rva": "0x253d005",
+      "expected_out": "4881ea92736000",
+      "patch": "488d15bcfd2a05"
+    },
+    {
+      "rva": "0x253d0a7",
+      "expected_out": "4981e8553c5f00",
+      "patch": "4c8d05068a1805"
+    },
+    {
+      "rva": "0x253d309",
+      "expected_out": "4881ea00bf6700",
+      "patch": "488d15d8fa2a05"
+    },
+    {
+      "rva": "0x253d32a",
+      "expected_out": "4881eafc5d6900",
+      "patch": "488d1597fa2a05"
+    },
+    {
+      "rva": "0x253d350",
+      "expected_out": "4981e8c3876600",
+      "patch": "4c8d05497f1805"
+    },
+    {
+      "rva": "0x253d679",
+      "expected_out": "4881ea9f1e7500",
+      "patch": "488d1548f72a05"
+    },
+    {
+      "rva": "0x253d6b2",
+      "expected_out": "4881eadc557600",
+      "patch": "488d150ff72a05"
+    },
+    {
+      "rva": "0x253d6d9",
+      "expected_out": "4881ea198d7700",
+      "patch": "488d15e8f62a05"
+    },
+    {
+      "rva": "0x253d8e5",
+      "expected_out": "4881eac8707e00",
+      "patch": "488d15dcf42a05"
+    },
+    {
+      "rva": "0x253d941",
+      "expected_out": "4881ea05a87f00",
+      "patch": "488d1580f42a05"
+    },
+    {
+      "rva": "0x253db15",
+      "expected_out": "4881ea77548500",
+      "patch": "488d15acf22a05"
+    },
+    {
+      "rva": "0x253db59",
+      "expected_out": "4881eab48b8600",
+      "patch": "488d15a0f22a05"
+    },
+    {
+      "rva": "0x253db7a",
+      "expected_out": "4881eaf1c28700",
+      "patch": "488d1547f22a05"
+    },
+    {
+      "rva": "0x253de00",
+      "expected_out": "4881ea53eb9300",
+      "patch": "488d15c1ef2a05"
+    },
+    {
+      "rva": "0x253de5c",
+      "expected_out": "4881ea90229500",
+      "patch": "488d159def2a05"
+    },
+    {
+      "rva": "0x253de83",
+      "expected_out": "4881eacd599600",
+      "patch": "488d153eef2a05"
+    },
+    {
+      "rva": "0x253eb34",
+      "expected_out": "4881ea5f4f2700",
+      "patch": "488d158de22a05"
+    },
+    {
+      "rva": "0x253ecb6",
+      "expected_out": "4881ea5f4f2700",
+      "patch": "488d150be12a05"
+    },
+    {
+      "rva": "0x253ee35",
+      "expected_out": "4881ea5f4f2700",
+      "patch": "488d158cdf2a05"
+    },
+    {
+      "rva": "0x253efc2",
+      "expected_out": "4881ea2fc33a00",
+      "patch": "488d15ffdd2a05"
+    },
+    {
+      "rva": "0x253f150",
+      "expected_out": "4881ea2fc33a00",
+      "patch": "488d1571dc2a05"
+    },
+    {
+      "rva": "0x253f283",
+      "expected_out": "4881ea131c4600",
+      "patch": "488d153edb2a05"
+    },
+    {
+      "rva": "0x25449b4",
+      "expected_out": "4881ea4d7a6200",
+      "patch": "488d1505862a05"
+    },
+    {
+      "rva": "0x25471c4",
+      "expected_out": "4881eac0ef1900",
+      "patch": "488d158d5d2a05"
+    },
+    {
+      "rva": "0x2547203",
+      "expected_out": "4881ea7bf61b00",
+      "patch": "488d154e5d2a05"
+    },
+    {
+      "rva": "0x2547224",
+      "expected_out": "4881eac0ef1900",
+      "patch": "488d152d5d2a05"
+    },
+    {
+      "rva": "0x2547245",
+      "expected_out": "4881ea7bf61b00",
+      "patch": "488d150c5d2a05"
+    },
+    {
+      "rva": "0x2548510",
+      "expected_out": "4881ea1c25c400",
+      "patch": "488d15d1482a05"
+    },
+    {
+      "rva": "0x254ed0a",
+      "expected_out": "4881ea0eb1fd00",
+      "patch": "488d15a7ea2905"
+    },
+    {
+      "rva": "0x2551267",
+      "expected_out": "4881ea0eb1fd00",
+      "patch": "488d154ac52905"
+    },
+    {
+      "rva": "0x2557952",
+      "expected_out": "4881ea3298be01",
+      "patch": "488d156f5e2905"
+    },
+    {
+      "rva": "0x2557973",
+      "expected_out": "4881ea670dc301",
+      "patch": "488d15665e2905"
+    },
+    {
+      "rva": "0x2557994",
+      "expected_out": "4881ea9c82c701",
+      "patch": "488d155d5e2905"
+    },
+    {
+      "rva": "0x2559800",
+      "expected_out": "4881eaf3912201",
+      "patch": "488d15a9402905"
+    },
+    {
+      "rva": "0x255f200",
+      "expected_out": "4881ead2834600",
+      "patch": "488d15d1e92805"
+    },
+    {
+      "rva": "0x255f238",
+      "expected_out": "4881ea7d064f00",
+      "patch": "488d15e1e62805"
+    },
+    {
+      "rva": "0x255f267",
+      "expected_out": "4881ea6f51f000",
+      "patch": "488d154ae52805"
+    },
+    {
+      "rva": "0x25620de",
+      "expected_out": "4881ea38ccb800",
+      "patch": "488d15e3b92805"
+    },
+    {
+      "rva": "0x256210a",
+      "expected_out": "4881eab23abb00",
+      "patch": "488d15ffb92805"
+    },
+    {
+      "rva": "0x256565a",
+      "expected_out": "4881ea670dc301",
+      "patch": "488d157f812805"
+    },
+    {
+      "rva": "0x256567b",
+      "expected_out": "4881ea9c82c701",
+      "patch": "488d1576812805"
+    },
+    {
+      "rva": "0x25c23a5",
+      "expected_out": "4881ea670dc301",
+      "patch": "488d1534b42205"
+    },
+    {
+      "rva": "0x25c23f0",
+      "expected_out": "4881ea3298be01",
+      "patch": "488d15d1b32205"
+    },
+    {
+      "rva": "0x25fefdd",
+      "expected_out": "4881c1ef3485ff",
+      "patch": "488d0ddc751f05"
+    },
+    {
+      "rva": "0x28abe06",
+      "expected_out": "498d924bf9f5ff",
+      "patch": "488d156b15f704"
+    },
+    {
+      "rva": "0x28d5aea",
+      "expected_out": "4881c121d1a4ff",
+      "patch": "488d0d5766f404"
+    },
+    {
+      "rva": "0x2d85b76",
+      "expected_out": "498d932f2bf4ff",
+      "patch": "488d155bcaaa04"
+    },
+    {
+      "rva": "0x2d85b7d",
+      "expected_out": "498d8a1cbaf9ff",
+      "patch": "488d0d14869804"
+    },
+    {
+      "rva": "0x2da82f9",
+      "expected_out": "498d93e468fcff",
+      "patch": "488d1588aca804"
+    },
+    {
+      "rva": "0x2da8300",
+      "expected_out": "498d8a978afcff",
+      "patch": "488d0d49289b04"
+    },
+    {
+      "rva": "0x2dadbf2",
+      "expected_out": "498d93e468fcff",
+      "patch": "488d158f53a804"
+    },
+    {
+      "rva": "0x2dadbf9",
+      "expected_out": "498d8a978afcff",
+      "patch": "488d0d50cf9a04"
+    },
+    {
+      "rva": "0x2db3332",
+      "expected_out": "498d93e468fcff",
+      "patch": "488d154ffca704"
+    },
+    {
+      "rva": "0x2db3339",
+      "expected_out": "498d8a978afcff",
+      "patch": "488d0d10789a04"
+    },
+    {
+      "rva": "0x2f6c664",
+      "expected_out": "498d93c274feff",
+      "patch": "488d15758c8d04"
+    },
+    {
+      "rva": "0x2f6c66b",
+      "expected_out": "498d8acc52f7ff",
+      "patch": "488d0d366d7804"
+    },
+    {
+      "rva": "0x2f70e3a",
+      "expected_out": "498d8a859bf7ff",
+      "patch": "488d0d67257804"
+    },
+    {
+      "rva": "0x2f716b1",
+      "expected_out": "498d8aa2d5fbff",
+      "patch": "488d0df01c7804"
+    },
+    {
+      "rva": "0x2f75060",
+      "expected_out": "498d8a84fcf1ff",
+      "patch": "488d0d41e37704"
+    },
+    {
+      "rva": "0x2f7fbf8",
+      "expected_out": "498d8ab201ffff",
+      "patch": "488d0da9377704"
+    },
+    {
+      "rva": "0x2f9b443",
+      "expected_out": "4881c1d5a124fe",
+      "patch": "488d0d8ebc8a04"
+    },
+    {
+      "rva": "0x2faaf0a",
+      "expected_out": "498d921e97f0ff",
+      "patch": "488d15bfcb8904"
+    },
+    {
+      "rva": "0x2faf5af",
+      "expected_out": "498d931f55f6ff",
+      "patch": "488d1542848904"
+    },
+    {
+      "rva": "0x2faf5b6",
+      "expected_out": "498d8a26f3f7ff",
+      "patch": "488d0deb3d7404"
+    },
+    {
+      "rva": "0x2fbcee7",
+      "expected_out": "4881ea2df03e01",
+      "patch": "488d1592b78804"
+    },
+    {
+      "rva": "0x2fc5d52",
+      "expected_out": "498d8ad793f1ff",
+      "patch": "488d0d4fd67204"
+    },
+    {
+      "rva": "0x2fc79b4",
+      "expected_out": "498d8a298ef8ff",
+      "patch": "488d0dedb97204"
+    },
+    {
+      "rva": "0x2fc88ff",
+      "expected_out": "498d8a951ffaff",
+      "patch": "488d0da2aa7204"
+    },
+    {
+      "rva": "0x2fe72ea",
+      "expected_out": "498d8a39f2f7ff",
+      "patch": "488d0db7c07004"
+    },
+    {
+      "rva": "0x2ff98af",
+      "expected_out": "498d9394ebfdff",
+      "patch": "488d15ba358504"
+    },
+    {
+      "rva": "0x2ff98b6",
+      "expected_out": "498d8a6f9af0ff",
+      "patch": "488d0deb9a6f04"
+    },
+    {
+      "rva": "0x2ff9dbc",
+      "expected_out": "498d8a430cf1ff",
+      "patch": "488d0de5956f04"
+    },
+    {
+      "rva": "0x2ffa992",
+      "expected_out": "498d93f58ef8ff",
+      "patch": "488d15ff228504"
+    },
+    {
+      "rva": "0x2ffa999",
+      "expected_out": "498d8ae98cfaff",
+      "patch": "488d0d088a6f04"
+    },
+    {
+      "rva": "0x2ffd34a",
+      "expected_out": "498d9354eff8ff",
+      "patch": "488d159ffb8404"
+    },
+    {
+      "rva": "0x2ffd351",
+      "expected_out": "498d8a5feaffff",
+      "patch": "488d0d50606f04"
+    },
+    {
+      "rva": "0x3065106",
+      "expected_out": "4881c1bfacf9fd",
+      "patch": "488d0d33027f04"
+    },
+    {
+      "rva": "0x3074240",
+      "expected_out": "498d8a13effdff",
+      "patch": "488d0dc92d6b04"
+    },
+    {
+      "rva": "0x308d28f",
+      "expected_out": "4881c109cc46ff",
+      "patch": "488d0ddac97c04"
+    },
+    {
+      "rva": "0x33149c5",
+      "expected_out": "4881ea52637a00",
+      "patch": "488d1504355604"
+    },
+    {
+      "rva": "0x3314a42",
+      "expected_out": "4881eaccd17c00",
+      "patch": "488d1527345604"
+    },
+    {
+      "rva": "0x331d8c2",
+      "expected_out": "488b442420",
+      "patch": "488d05d7b1"
+    },
+    {
+      "rva": "0x331d8c7",
+      "expected_out": "488d4c2448",
+      "patch": "5504488d4c"
+    },
+    {
+      "rva": "0x331d8cc",
+      "expected_out": "0f1035859e3b05",
+      "patch": "24480f1035839e"
+    },
+    {
+      "rva": "0x331d8d3",
+      "expected_out": "482d2efa8800",
+      "patch": "3b0590909090"
+    },
+    {
+      "rva": "0x331d956",
+      "expected_out": "4881ea6aea0800",
+      "patch": "488d15f3ac5504"
+    },
+    {
+      "rva": "0x3323b34",
+      "expected_out": "4881ea6aea0800",
+      "patch": "488d15154b5504"
+    },
+    {
+      "rva": "0x3323db4",
+      "expected_out": "4881ea6aea0800",
+      "patch": "488d1595485504"
+    },
+    {
+      "rva": "0x338ef57",
+      "expected_out": "498d8a299cfaff",
+      "patch": "488d0d4e553704"
+    },
+    {
+      "rva": "0x34c1b44",
+      "expected_out": "498d8a2466f2ff",
+      "patch": "488d0d45ae3004"
+    },
+    {
+      "rva": "0x3527ff8",
+      "expected_out": "498d8aa01cf4ff",
+      "patch": "488d0d111d3604"
+    },
+    {
+      "rva": "0x3542e7f",
+      "expected_out": "498d8af402f4ff",
+      "patch": "488d0db6242b04"
+    },
+    {
+      "rva": "0x356fa32",
+      "expected_out": "498d96764e9cff",
+      "patch": "488d151f753504"
+    },
+    {
+      "rva": "0x3592746",
+      "expected_out": "488d93cddbc6ff",
+      "patch": "488d15a3693304"
+    },
+    {
+      "rva": "0x3721423",
+      "expected_out": "498d8adfd1f4ff",
+      "patch": "488d0d76cdfe03"
+    },
+    {
+      "rva": "0x385c9e0",
+      "expected_out": "498d8a1a65f8ff",
+      "patch": "488d0d71890804"
+    },
+    {
+      "rva": "0x385cf75",
+      "expected_out": "498d8add29f6ff",
+      "patch": "488d0ddc830804"
+    },
+    {
+      "rva": "0x38c4a99",
+      "expected_out": "498d8a0a71f9ff",
+      "patch": "488d0df01de103"
+    },
+    {
+      "rva": "0x38e2f7c",
+      "expected_out": "498d8afe80f3ff",
+      "patch": "488d0d0d39df03"
+    },
+    {
+      "rva": "0x391a5be",
+      "expected_out": "498d93f246f8ff",
+      "patch": "488d153348fd03"
+    },
+    {
+      "rva": "0x391a5c5",
+      "expected_out": "498d8ae05af0ff",
+      "patch": "488d0dfc7ef703"
+    },
+    {
+      "rva": "0x391ac91",
+      "expected_out": "498d932e3df9ff",
+      "patch": "488d15e840fd03"
+    },
+    {
+      "rva": "0x391ac98",
+      "expected_out": "498d8a9b5bf1ff",
+      "patch": "488d0d2978f703"
+    },
+    {
+      "rva": "0x391b310",
+      "expected_out": "498d8a6cdefcff",
+      "patch": "488d0db171f703"
+    },
+    {
+      "rva": "0x391c55d",
+      "expected_out": "498d8aeb67fbff",
+      "patch": "488d0d645ff703"
+    },
+    {
+      "rva": "0x391cfd7",
+      "expected_out": "498d8a1530f9ff",
+      "patch": "488d0dea54f703"
+    },
+    {
+      "rva": "0x391e2f1",
+      "expected_out": "498d8ac774f1ff",
+      "patch": "488d0dd041f703"
+    },
+    {
+      "rva": "0x392510f",
+      "expected_out": "498d92b931fdff",
+      "patch": "488d1512aefc03"
+    },
+    {
+      "rva": "0x3a35df3",
+      "expected_out": "498d8a9c2af6ff",
+      "patch": "488d0d8a87cc03"
+    },
+    {
+      "rva": "0x3a392eb",
+      "expected_out": "498d8a4b02fbff",
+      "patch": "488d0d9252cc03"
+    },
+    {
+      "rva": "0x3a3a451",
+      "expected_out": "498d93758df8ff",
+      "patch": "488d15b00eec03"
+    },
+    {
+      "rva": "0x3a3a458",
+      "expected_out": "498d8a5220f7ff",
+      "patch": "488d0d2541cc03"
+    },
+    {
+      "rva": "0x3a3ac31",
+      "expected_out": "498d9380dafaff",
+      "patch": "488d153007ec03"
+    },
+    {
+      "rva": "0x3a3ac38",
+      "expected_out": "498d8a0932f5ff",
+      "patch": "488d0d4539cc03"
+    },
+    {
+      "rva": "0x3a3b558",
+      "expected_out": "498d8a883cfbff",
+      "patch": "488d0d2530cc03"
+    },
+    {
+      "rva": "0x3aab342",
+      "expected_out": "4881ea37449f00",
+      "patch": "488d15cf24d403"
+    },
+    {
+      "rva": "0x3c3f776",
+      "expected_out": "498d8a9978fbff",
+      "patch": "488d0dd3b3b103"
+    },
+    {
+      "rva": "0x3c401ce",
+      "expected_out": "498d8a9103f5ff",
+      "patch": "488d0d7ba9b103"
+    },
+    {
+      "rva": "0x3c69df7",
+      "expected_out": "498d927351f1ff",
+      "patch": "488d15aaceca03"
+    },
+    {
+      "rva": "0x3d1c3fd",
+      "expected_out": "4881c13ae04cff",
+      "patch": "488d0dec33c003"
+    },
+    {
+      "rva": "0x3d1c584",
+      "expected_out": "4881c1c83347ff",
+      "patch": "488d0d2539c003"
+    },
+    {
+      "rva": "0x3de8500",
+      "expected_out": "498d8ace1df7ff",
+      "patch": "488d0d7d609103"
+    },
+    {
+      "rva": "0x3e50a7c",
+      "expected_out": "4881c1ebd386ff",
+      "patch": "488d0dbda7ad03"
+    },
+    {
+      "rva": "0x3f82b85",
+      "expected_out": "498d939509fdff",
+      "patch": "488d15b44d9b03"
+    },
+    {
+      "rva": "0x3f82b8c",
+      "expected_out": "498d8a3798f0ff",
+      "patch": "488d0d9d9c9903"
+    },
+    {
+      "rva": "0x3faaaf0",
+      "expected_out": "4881eac4cee700",
+      "patch": "488d15c12c8403"
+    },
+    {
+      "rva": "0x3faab0f",
+      "expected_out": "4881eac4cee700",
+      "patch": "488d15a22c8403"
+    },
+    {
+      "rva": "0x3faab2e",
+      "expected_out": "4881eac4cee700",
+      "patch": "488d15832c8403"
+    },
+    {
+      "rva": "0x3faab4d",
+      "expected_out": "4881eac4cee700",
+      "patch": "488d15642c8403"
+    },
+    {
+      "rva": "0x3faab6c",
+      "expected_out": "4881eac4cee700",
+      "patch": "488d15452c8403"
+    },
+    {
+      "rva": "0x3faab8b",
+      "expected_out": "4881eac4cee700",
+      "patch": "488d15262c8403"
+    },
+    {
+      "rva": "0x3faabc2",
+      "expected_out": "4881ea3298be01",
+      "patch": "488d15ff2b8403"
+    },
+    {
+      "rva": "0x3faabe1",
+      "expected_out": "4881ea670dc301",
+      "patch": "488d15f82b8403"
+    },
+    {
+      "rva": "0x3faac4b",
+      "expected_out": "4881ea3298be01",
+      "patch": "488d15762b8403"
+    },
+    {
+      "rva": "0x3faac6a",
+      "expected_out": "4881ea670dc301",
+      "patch": "488d156f2b8403"
+    },
+    {
+      "rva": "0x3faac89",
+      "expected_out": "4881ea9c82c701",
+      "patch": "488d15682b8403"
+    },
+    {
+      "rva": "0x410c342",
+      "expected_out": "498d92d584f2ff",
+      "patch": "488d151fff8303"
+    },
+    {
+      "rva": "0x4147dc1",
+      "expected_out": "4881c14e8c6efc",
+      "patch": "488d0dd8608003"
+    },
+    {
+      "rva": "0x41701ce",
+      "expected_out": "488d974b2df8fe",
+      "patch": "488d1593127e03"
+    },
+    {
+      "rva": "0x4170513",
+      "expected_out": "488d9716b8f3fe",
+      "patch": "488d154e0f7e03"
+    },
+    {
+      "rva": "0x41986c5",
+      "expected_out": "488d97cdba36f3",
+      "patch": "488d159c8d7b03"
+    },
+    {
+      "rva": "0x4198a1c",
+      "expected_out": "488d9767312cf3",
+      "patch": "488d15458a7b03"
+    },
+    {
+      "rva": "0x4227648",
+      "expected_out": "498d8a1447f9ff",
+      "patch": "488d0d39157303"
+    },
+    {
+      "rva": "0x42b76de",
+      "expected_out": "498d8acb8ef9ff",
+      "patch": "488d0d6b344a03"
+    },
+    {
+      "rva": "0x42b9503",
+      "expected_out": "498d932f40fcff",
+      "patch": "488d158e796a03"
+    },
+    {
+      "rva": "0x42b950a",
+      "expected_out": "498d8a1947fdff",
+      "patch": "488d0d3f164a03"
+    },
+    {
+      "rva": "0x42d8b4c",
+      "expected_out": "498d92d3a5f8ff",
+      "patch": "488d1565996803"
+    },
+    {
+      "rva": "0x42d9402",
+      "expected_out": "498d922477f3ff",
+      "patch": "488d1507916803"
+    },
+    {
+      "rva": "0x42f4229",
+      "expected_out": "498d923b04f0ff",
+      "patch": "488d15e8e46603"
+    },
+    {
+      "rva": "0x43190c2",
+      "expected_out": "498d8a1fc4fcff",
+      "patch": "488d0d871a4403"
+    },
+    {
+      "rva": "0x4338d29",
+      "expected_out": "498d8a45b2f9ff",
+      "patch": "488d0d201e4203"
+    },
+    {
+      "rva": "0x43430b0",
+      "expected_out": "498d8a5019fcff",
+      "patch": "488d0d997a4103"
+    },
+    {
+      "rva": "0x4343a46",
+      "expected_out": "498d8ac767ffff",
+      "patch": "488d0d03714103"
+    },
+    {
+      "rva": "0x43d5c64",
+      "expected_out": "498d8a772cfaff",
+      "patch": "488d0d3dd73103"
+    },
+    {
+      "rva": "0x442403b",
+      "expected_out": "498d8ae6d0f6ff",
+      "patch": "488d0d0e6b3303"
+    },
+    {
+      "rva": "0x444be66",
+      "expected_out": "498d930955f8ff",
+      "patch": "488d1513ef5103"
+    },
+    {
+      "rva": "0x444be6d",
+      "expected_out": "498d8a4b42f5ff",
+      "patch": "488d0ddcec3003"
+    },
+    {
+      "rva": "0x4468d15",
+      "expected_out": "498d8a19d6f9ff",
+      "patch": "488d0d341e2f03"
+    },
+    {
+      "rva": "0x44be03e",
+      "expected_out": "498d8aed75f5ff",
+      "patch": "488d0d0bcb2903"
+    },
+    {
+      "rva": "0x44c130e",
+      "expected_out": "498d8a7cd0faff",
+      "patch": "488d0d3b982903"
+    },
+    {
+      "rva": "0x44c2f08",
+      "expected_out": "498d8aa176f6ff",
+      "patch": "488d0d417c2903"
+    },
+    {
+      "rva": "0x44f4d1b",
+      "expected_out": "498d8ad4c8f4ff",
+      "patch": "488d0d7ed31f03"
+    },
+    {
+      "rva": "0x44f6193",
+      "expected_out": "498d8a2749fdff",
+      "patch": "488d0d06bf1f03"
+    },
+    {
+      "rva": "0x44ff121",
+      "expected_out": "498d8acc99f9ff",
+      "patch": "488d0dfced2203"
+    },
+    {
+      "rva": "0x44ff699",
+      "expected_out": "498d93ca7bfdff",
+      "patch": "488d15e8fb4603"
+    },
+    {
+      "rva": "0x44ff6a0",
+      "expected_out": "498d8af048f1ff",
+      "patch": "488d0d7de82203"
+    },
+    {
+      "rva": "0x44ffd3c",
+      "expected_out": "498d93ca6af5ff",
+      "patch": "488d1595f44603"
+    },
+    {
+      "rva": "0x44ffd43",
+      "expected_out": "498d8a3e6bf7ff",
+      "patch": "488d0ddae12203"
+    },
+    {
+      "rva": "0x4502939",
+      "expected_out": "498d8aa4d2f5ff",
+      "patch": "488d0de4b52203"
+    },
+    {
+      "rva": "0x450309f",
+      "expected_out": "498d927245f1ff",
+      "patch": "488d158ac24603"
+    },
+    {
+      "rva": "0x4503fe9",
+      "expected_out": "498d924c56f4ff",
+      "patch": "488d15f0b24603"
+    },
+    {
+      "rva": "0x452d5ca",
+      "expected_out": "498d8aeb40f2ff",
+      "patch": "488d0d53092003"
+    },
+    {
+      "rva": "0x455bfbe",
+      "expected_out": "498d8ad38df0ff",
+      "patch": "488d0d5f1f1d03"
+    },
+    {
+      "rva": "0x45f8c5e",
+      "expected_out": "4881c15cb7daff",
+      "patch": "488d0d4bf53703"
+    },
+    {
+      "rva": "0x462d7d0",
+      "expected_out": "498d93e964ffff",
+      "patch": "488d1541c13403"
+    },
+    {
+      "rva": "0x462d7d7",
+      "expected_out": "498d8a6733f8ff",
+      "patch": "488d0dba090e03"
+    },
+    {
+      "rva": "0x464b377",
+      "expected_out": "498d92765af0ff",
+      "patch": "488d1502ec3203"
+    },
+    {
+      "rva": "0x4658eec",
+      "expected_out": "498d93edf2f8ff",
+      "patch": "488d157d1a3203"
+    },
+    {
+      "rva": "0x4658ef3",
+      "expected_out": "498d8a1364faff",
+      "patch": "488d0daea40903"
+    },
+    {
+      "rva": "0x465a3f8",
+      "expected_out": "498d8adeb7ffff",
+      "patch": "488d0da98f0903"
+    },
+    {
+      "rva": "0x46a179f",
+      "expected_out": "4881eac4cee700",
+      "patch": "488d1512c01403"
+    },
+    {
+      "rva": "0x4884e8e",
+      "expected_out": "498d8a1770f9ff",
+      "patch": "488d0d2f25e602"
+    },
+    {
+      "rva": "0x493a44f",
+      "expected_out": "4881eaca80b100",
+      "patch": "488d15b23b0603"
+    },
+    {
+      "rva": "0x4989463",
+      "expected_out": "498d932ca9f7ff",
+      "patch": "488d15c6730103"
+    },
+    {
+      "rva": "0x498946a",
+      "expected_out": "498d8aa61df2ff",
+      "patch": "488d0dcf83e202"
+    },
+    {
+      "rva": "0x4af4d81",
+      "expected_out": "4881ea670dc301",
+      "patch": "488d15588acf02"
+    },
+    {
+      "rva": "0x4af4dcc",
+      "expected_out": "4881ea3298be01",
+      "patch": "488d15f589cf02"
+    },
+    {
+      "rva": "0x4b64ff1",
+      "expected_out": "498d9380b0f8ff",
+      "patch": "488d15003ee502"
+    },
+    {
+      "rva": "0x4b64ff8",
+      "expected_out": "498d8a6bc1f4ff",
+      "patch": "488d0d713de502"
+    },
+    {
+      "rva": "0x4b65cc2",
+      "expected_out": "498d937cdbfaff",
+      "patch": "488d152731e502"
+    },
+    {
+      "rva": "0x4b65cc9",
+      "expected_out": "498d8ad79ef7ff",
+      "patch": "488d0da030e502"
+    },
+    {
+      "rva": "0x4bbeb8f",
+      "expected_out": "4881c15d884efc",
+      "patch": "488d0d9ae5df02"
+    },
+    {
+      "rva": "0x4bde47a",
+      "expected_out": "488d930d1016f1",
+      "patch": "488d15afd6dd02"
+    },
+    {
+      "rva": "0x4c0089c",
+      "expected_out": "498d8a349cf8ff",
+      "patch": "488d0dfdd8b002"
+    },
+    {
+      "rva": "0x4c2c1bc",
+      "expected_out": "488d93643356e8",
+      "patch": "488d1555b4d902"
+    },
+    {
+      "rva": "0x4c2c2ae",
+      "expected_out": "488d93ad8d52e8",
+      "patch": "488d159bb2d902"
+    },
+    {
+      "rva": "0x4c2c4a2",
+      "expected_out": "488d93d55742e8",
+      "patch": "488d1567b0d902"
+    },
+    {
+      "rva": "0x4c2e016",
+      "expected_out": "488d9315a9c0e7",
+      "patch": "488d15fb95d902"
+    },
+    {
+      "rva": "0x4c2e108",
+      "expected_out": "488d931d6bbde7",
+      "patch": "488d154194d902"
+    },
+    {
+      "rva": "0x4c2e2fc",
+      "expected_out": "488d934535ade7",
+      "patch": "488d150d92d902"
+    },
+    {
+      "rva": "0x4c71243",
+      "expected_out": "488d97a06db8fd",
+      "patch": "488d15ae92d502"
+    },
+    {
+      "rva": "0x4c77fe4",
+      "expected_out": "488d97b980c1fb",
+      "patch": "488d15ed0dd502"
+    },
+    {
+      "rva": "0x4c78553",
+      "expected_out": "488d97cd65b9fb",
+      "patch": "488d15f607d502"
+    },
+    {
+      "rva": "0x4c8899a",
+      "expected_out": "498d8ac329f7ff",
+      "patch": "488d0dff57a802"
+    },
+    {
+      "rva": "0x4c9d5df",
+      "expected_out": "488d93876a33f9",
+      "patch": "488d15f207d302"
+    },
+    {
+      "rva": "0x4cc42a3",
+      "expected_out": "488d8200200000",
+      "patch": "488d05dec69a02"
+    },
+    {
+      "rva": "0x4cf183a",
+      "expected_out": "498d92f12efeff",
+      "patch": "488d15b70fce02"
+    },
+    {
+      "rva": "0x4d21ce7",
+      "expected_out": "4881c150e19afa",
+      "patch": "488d0d6a50cb02"
+    },
+    {
+      "rva": "0x4d22333",
+      "expected_out": "4881c1571b7efa",
+      "patch": "488d0db650cb02"
+    },
+    {
+      "rva": "0x4d25ab1",
+      "expected_out": "4881c1358588f9",
+      "patch": "488d0d0809cb02"
+    },
+    {
+      "rva": "0x4d6ed02",
+      "expected_out": "498d92fb27f1ff",
+      "patch": "488d1527e2c602"
+    },
+    {
+      "rva": "0x4daa6fe",
+      "expected_out": "498d8ae1d8f4ff",
+      "patch": "488d0d9b3a9602"
+    },
+    {
+      "rva": "0x4e2a81d",
+      "expected_out": "488d96cc53adff",
+      "patch": "488d155cb8bb02"
+    },
+    {
+      "rva": "0x4e2c73d",
+      "expected_out": "498d8a433ff2ff",
+      "patch": "488d0d5c1a8e02"
+    },
+    {
+      "rva": "0x4ee9b90",
+      "expected_out": "498d933c62f0ff",
+      "patch": "488d1529dfb002"
+    },
+    {
+      "rva": "0x4ee9b97",
+      "expected_out": "498d8af871f6ff",
+      "patch": "488d0dea628102"
+    },
+    {
+      "rva": "0x514c496",
+      "expected_out": "498d934344f1ff",
+      "patch": "488d15836c8d02"
+    },
+    {
+      "rva": "0x514c49d",
+      "expected_out": "498d8a81c6f3ff",
+      "patch": "488d0de4395b02"
+    },
+    {
+      "rva": "0x5162d9f",
+      "expected_out": "498d9335cbf7ff",
+      "patch": "488d1582078c02"
+    },
+    {
+      "rva": "0x5162da6",
+      "expected_out": "498d8aad06fcff",
+      "patch": "488d0ddbd05902"
+    },
+    {
+      "rva": "0x5164f5b",
+      "expected_out": "498d931e79f0ff",
+      "patch": "488d153a056602"
+    },
+    {
+      "rva": "0x5164f62",
+      "expected_out": "498d8a8d4ff4ff",
+      "patch": "488d0d1faf5902"
+    },
+    {
+      "rva": "0x5166380",
+      "expected_out": "498d8a26b1f9ff",
+      "patch": "488d0d019b5902"
+    },
+    {
+      "rva": "0x516caa8",
+      "expected_out": "498d934fb5ffff",
+      "patch": "488d1529735902"
+    },
+    {
+      "rva": "0x516caaf",
+      "expected_out": "498d8aba31f2ff",
+      "patch": "488d0dd2335902"
+    },
+    {
+      "rva": "0x51daaef",
+      "expected_out": "498d8ad0c0fbff",
+      "patch": "488d0d92535202"
+    },
+    {
+      "rva": "0x51daeef",
+      "expected_out": "498d8ad0c0fbff",
+      "patch": "488d0d924f5202"
+    },
+    {
+      "rva": "0x5221fb0",
+      "expected_out": "4881c192f590ff",
+      "patch": "488d0df96c8002"
+    },
+    {
+      "rva": "0x52a003f",
+      "expected_out": "488d93bccfb3ff",
+      "patch": "488d152a157902"
+    },
+    {
+      "rva": "0x52a1f18",
+      "expected_out": "4881eac3876600",
+      "patch": "488d1561f77802"
+    },
+    {
+      "rva": "0x52a2d74",
+      "expected_out": "498d921db9fbff",
+      "patch": "488d1585ec7802"
+    },
+    {
+      "rva": "0x5302f6d",
+      "expected_out": "4881c1aa3fe8fd",
+      "patch": "488d0d7c7d7302"
+    },
+    {
+      "rva": "0x5303066",
+      "expected_out": "4881c13893e2fd",
+      "patch": "488d0dd37a7302"
+    },
+    {
+      "rva": "0x53b72c0",
+      "expected_out": "498d8ae61bffff",
+      "patch": "488d0dc9f53102"
+    },
+    {
+      "rva": "0x53b742d",
+      "expected_out": "498d8af25cf7ff",
+      "patch": "488d0d5cf43102"
+    },
+    {
+      "rva": "0x567d9ab",
+      "expected_out": "498d9308fbfcff",
+      "patch": "488d1586d73c02"
+    },
+    {
+      "rva": "0x567d9b2",
+      "expected_out": "498d8a5748f2ff",
+      "patch": "488d0d83cc0502"
+    },
+    {
+      "rva": "0x576b18b",
+      "expected_out": "488d93748362fd",
+      "patch": "488d15cecd2e02"
+    },
+    {
+      "rva": "0x57d556f",
+      "expected_out": "4881c1add3d3ff",
+      "patch": "488d0d4a9b2802"
+    },
+    {
+      "rva": "0x5824f48",
+      "expected_out": "498d8acf1cfbff",
+      "patch": "488d0d6dfdef01"
+    },
+    {
+      "rva": "0x5828c81",
+      "expected_out": "498d9245d9fbff",
+      "patch": "488d15d0e02302"
+    },
+    {
+      "rva": "0x58330e6",
+      "expected_out": "498d926938f6ff",
+      "patch": "488d1523432302"
+    },
+    {
+      "rva": "0x585be9c",
+      "expected_out": "498d925e43fbff",
+      "patch": "488d1525e52002"
+    },
+    {
+      "rva": "0x5e0a6e0",
+      "expected_out": "498d93da45f9ff",
+      "patch": "488d15b192ca01"
+    },
+    {
+      "rva": "0x5e0a6e7",
+      "expected_out": "498d8a1d30f6ff",
+      "patch": "488d0d4eff8c01"
+    },
+    {
+      "rva": "0x60d3be8",
+      "expected_out": "498d8a1ab5f4ff",
+      "patch": "488d0dbd086301"
+    },
+    {
+      "rva": "0x60d7a26",
+      "expected_out": "498d93485efdff",
+      "patch": "488d157335a101"
+    },
+    {
+      "rva": "0x60d7a2d",
+      "expected_out": "498d8ad0befdff",
+      "patch": "488d0d78ca6201"
+    },
+    {
+      "rva": "0x60fdd53",
+      "expected_out": "498d93148cf8ff",
+      "patch": "488d153e109f01"
+    },
+    {
+      "rva": "0x60fdd5a",
+      "expected_out": "498d8a2ecbfdff",
+      "patch": "488d0defcd6501"
+    },
+    {
+      "rva": "0x60fe1a1",
+      "expected_out": "498d937090fcff",
+      "patch": "488d15f00b9f01"
+    },
+    {
+      "rva": "0x60fe1a8",
+      "expected_out": "498d8a4488feff",
+      "patch": "488d0da1c96501"
+    },
+    {
+      "rva": "0x61ce21b",
+      "expected_out": "4881c190a4c5ff",
+      "patch": "488d0dc63a9201"
+    },
+    {
+      "rva": "0x62dc1a3",
+      "expected_out": "498dbd00100000",
+      "patch": "488d3d569e7a00"
+    },
+    {
+      "rva": "0x62dc2b5",
+      "expected_out": "4881c700100000",
+      "patch": "488d3d44ad7a00"
+    },
+    {
+      "rva": "0x657622a",
+      "expected_out": "488d93d3581bfb",
+      "patch": "488d15c7801401"
+    },
+    {
+      "rva": "0x6620fd1",
+      "expected_out": "488d937f98b2ff",
+      "patch": "488d1558001001"
+    },
+    {
+      "rva": "0x6622569",
+      "expected_out": "488d93052ab0ff",
+      "patch": "488d15d01b1001"
+    },
+    {
+      "rva": "0x66226df",
+      "expected_out": "488d935b7059ff",
+      "patch": "488d15221c1001"
+    },
+    {
+      "rva": "0x66227d5",
+      "expected_out": "488d93522643ff",
+      "patch": "488d159c1b1001"
+    },
+    {
+      "rva": "0x66228d5",
+      "expected_out": "488d93008230ff",
+      "patch": "488d15d41a1001"
+    },
+    {
+      "rva": "0x66229c9",
+      "expected_out": "488d93db9025ff",
+      "patch": "488d15181a1001"
+    },
+    {
+      "rva": "0x6626182",
+      "expected_out": "488d935cfcd3fd",
+      "patch": "488d1517ec1001"
+    },
+    {
+      "rva": "0x66262c1",
+      "expected_out": "488d93a1f5d1fd",
+      "patch": "488d15d8ea1001"
+    },
+    {
+      "rva": "0x66347d7",
+      "expected_out": "488d97cc570efe",
+      "patch": "488d1562af1101"
+    },
+    {
+      "rva": "0x6634b6b",
+      "expected_out": "488d97ede71afe",
+      "patch": "488d15ceab1101"
+    },
+    {
+      "rva": "0x6635d6b",
+      "expected_out": "488d97c1b8cbff",
+      "patch": "488d157ec11101"
+    },
+    {
+      "rva": "0x664cc73",
+      "expected_out": "488d931e3958ff",
+      "patch": "488d1556151201"
+    },
+    {
+      "rva": "0x66516ab",
+      "expected_out": "488d93fef32dfe",
+      "patch": "488d151e3c1201"
+    },
+    {
+      "rva": "0x66c33ea",
+      "expected_out": "488d93cb4dc4fe",
+      "patch": "488d153f521801"
+    },
+    {
+      "rva": "0x66d151a",
+      "expected_out": "488d93411a30ff",
+      "patch": "488d15475f1a01"
+    },
+    {
+      "rva": "0x66d1c90",
+      "expected_out": "488d9386d6f6fd",
+      "patch": "488d15d9621a01"
+    },
+    {
+      "rva": "0x66dbcc4",
+      "expected_out": "488d935f90bfff",
+      "patch": "488d1595651b01"
+    },
+    {
+      "rva": "0x66dbe2a",
+      "expected_out": "488d935646a9ff",
+      "patch": "488d158f641b01"
+    },
+    {
+      "rva": "0x66dccba",
+      "expected_out": "488d977aaf9aff",
+      "patch": "488d15f7811b01"
+    },
+    {
+      "rva": "0x66e15c4",
+      "expected_out": "488d93f354ebff",
+      "patch": "488d15e5e81e01"
+    },
+    {
+      "rva": "0x66e75fc",
+      "expected_out": "488d972b72c0f9",
+      "patch": "488d154dda1e01"
+    },
+    {
+      "rva": "0x66e7794",
+      "expected_out": "488d93d93f5aff",
+      "patch": "488d1515ef1e01"
+    },
+    {
+      "rva": "0x66e87ba",
+      "expected_out": "488d934e06ddfe",
+      "patch": "488d15bff91e01"
+    },
+    {
+      "rva": "0x6708b77",
+      "expected_out": "488d932ceeb6fe",
+      "patch": "488d1502622001"
+    },
+    {
+      "rva": "0x670f444",
+      "expected_out": "488d932c2beeff",
+      "patch": "488d1565972001"
+    },
+    {
+      "rva": "0x6724c49",
+      "expected_out": "488d93263cedfe",
+      "patch": "488d1500992101"
+    },
+    {
+      "rva": "0x672d970",
+      "expected_out": "488d93fb1a49fe",
+      "patch": "488d1529e42101"
+    },
+    {
+      "rva": "0x672db1a",
+      "expected_out": "488d93236769fd",
+      "patch": "488d1577df2101"
+    },
+    {
+      "rva": "0x672dbcc",
+      "expected_out": "488d97b49348fd",
+      "patch": "488d150dde2101"
+    },
+    {
+      "rva": "0x672dd2d",
+      "expected_out": "488d93c1461ffa",
+      "patch": "488d154ce22101"
+    },
+    {
+      "rva": "0x672ef80",
+      "expected_out": "488d93823460fe",
+      "patch": "488d1571f02101"
+    },
+    {
+      "rva": "0x672fa80",
+      "expected_out": "488d9363774ffd",
+      "patch": "488d15b9e02101"
+    },
+    {
+      "rva": "0x672fb20",
+      "expected_out": "488d933a2546fd",
+      "patch": "488d15e1df2101"
+    },
+    {
+      "rva": "0x672fbc0",
+      "expected_out": "488d93fc652bfd",
+      "patch": "488d1591de2101"
+    },
+    {
+      "rva": "0x672fc60",
+      "expected_out": "488d935d061efd",
+      "patch": "488d15b1dd2101"
+    },
+    {
+      "rva": "0x672fd5c",
+      "expected_out": "488d93e41f35fd",
+      "patch": "488d1575dc2101"
+    },
+    {
+      "rva": "0x67307cb",
+      "expected_out": "488d9359a980fb",
+      "patch": "488d15aee22101"
+    },
+    {
+      "rva": "0x6730cc7",
+      "expected_out": "488d93bc20d0f8",
+      "patch": "488d15a2d92101"
+    },
+    {
+      "rva": "0x67342ed",
+      "expected_out": "488d93c57a6af2",
+      "patch": "488d15fcd92101"
+    },
+    {
+      "rva": "0x67345a7",
+      "expected_out": "488d93c5bb02f2",
+      "patch": "488d15a2d12101"
+    },
+    {
+      "rva": "0x67360ea",
+      "expected_out": "488d931c727ffb",
+      "patch": "488d15b7d92101"
+    },
+    {
+      "rva": "0x673617a",
+      "expected_out": "488d9387253afb",
+      "patch": "488d152fd82101"
+    },
+    {
+      "rva": "0x6738712",
+      "expected_out": "488d9355c2f0fd",
+      "patch": "488d1507592201"
+    },
+    {
+      "rva": "0x6739065",
+      "expected_out": "488d934babc7ff",
+      "patch": "488d15a4722201"
+    },
+    {
+      "rva": "0x673ac00",
+      "expected_out": "488d935ff921ef",
+      "patch": "488d15d1622201"
+    },
+    {
+      "rva": "0x673c705",
+      "expected_out": "488d936bb3baff",
+      "patch": "488d15b46c2201"
+    },
+    {
+      "rva": "0x673c825",
+      "expected_out": "488d93363eb6ff",
+      "patch": "488d15c4542101"
+    },
+    {
+      "rva": "0x673cd2d",
+      "expected_out": "488d93d625ddff",
+      "patch": "488d1544712201"
+    },
+    {
+      "rva": "0x673d330",
+      "expected_out": "488d9349dc2cff",
+      "patch": "488d15c9702201"
+    },
+    {
+      "rva": "0x673d3c0",
+      "expected_out": "488d935dc124ff",
+      "patch": "488d1539702201"
+    },
+    {
+      "rva": "0x673d450",
+      "expected_out": "488d9345bcc6fe",
+      "patch": "488d15a1702201"
+    },
+    {
+      "rva": "0x673d51a",
+      "expected_out": "488d937e962afd",
+      "patch": "488d15df6e2201"
+    },
+    {
+      "rva": "0x673e6da",
+      "expected_out": "488d93a1f5d1fd",
+      "patch": "488d15a7682201"
+    },
+    {
+      "rva": "0x673e851",
+      "expected_out": "488d9326ffb5fd",
+      "patch": "488d1568652201"
+    },
+    {
+      "rva": "0x674291d",
+      "expected_out": "488d93f2ccd1ff",
+      "patch": "488d15345f2201"
+    },
+    {
+      "rva": "0x6744afa",
+      "expected_out": "488d93971f41ff",
+      "patch": "488d15cf792201"
+    },
+    {
+      "rva": "0x6744be0",
+      "expected_out": "488d93eb141fff",
+      "patch": "488d1579792201"
+    },
+    {
+      "rva": "0x67476b3",
+      "expected_out": "488d939b803fff",
+      "patch": "488d15e66f2201"
+    },
+    {
+      "rva": "0x674ffa4",
+      "expected_out": "488d939af825ff",
+      "patch": "488d15a5df2201"
+    },
+    {
+      "rva": "0x6758641",
+      "expected_out": "488d93e6ea6eff",
+      "patch": "488d1540462301"
+    },
+    {
+      "rva": "0x6765347",
+      "expected_out": "488d934e84acff",
+      "patch": "488d159a7b2301"
+    },
+    {
+      "rva": "0x676f1e0",
+      "expected_out": "488d93feb6f6fc",
+      "patch": "488d15c1d82301"
+    },
+    {
+      "rva": "0x6778f8d",
+      "expected_out": "488d968ad5ccf1",
+      "patch": "488d152cbd2401"
+    },
+    {
+      "rva": "0x6779862",
+      "expected_out": "488d964e7b62e9",
+      "patch": "488d1597d92401"
+    },
+    {
+      "rva": "0x677c560",
+      "expected_out": "488d932dcfaef4",
+      "patch": "488d15990a2501"
+    },
+    {
+      "rva": "0x678206e",
+      "expected_out": "488d930cb14efa",
+      "patch": "488d158b802501"
+    },
+    {
+      "rva": "0x67822a2",
+      "expected_out": "488d939a8679f9",
+      "patch": "488d155f812501"
+    },
+    {
+      "rva": "0x6785538",
+      "expected_out": "488d9337c6cfff",
+      "patch": "488d1541dd2501"
+    },
+    {
+      "rva": "0x67a1386",
+      "expected_out": "488d936d451eff",
+      "patch": "488d15d3af2801"
+    },
+    {
+      "rva": "0x67abab8",
+      "expected_out": "488d9331d7cefe",
+      "patch": "488d1551e72901"
+    },
+    {
+      "rva": "0x67af3f2",
+      "expected_out": "488d97d497dafe",
+      "patch": "488d1507ba2901"
+    },
+    {
+      "rva": "0x67b1667",
+      "expected_out": "488d93c030b2ff",
+      "patch": "488d1512b92901"
+    },
+    {
+      "rva": "0x67ec2ca",
+      "expected_out": "488d93b93767ff",
+      "patch": "488d15cf1c2d01"
+    }
+  ]
+}
