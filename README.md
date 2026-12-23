@@ -4,7 +4,7 @@ Offline Roblox client unpacker, INT3/branch-trap recoverer, and out-only `.text`
 
 ## Build
 
-Requires MSVC (`vcvars64.bat`), Unicorn Engine (`unicorn.lib`), and Capstone 5.0.7 (`capstone` headers + `capstone.dll` at runtime).
+Requires MSVC (`vswhere.exe` / `vcvars64.bat`), Unicorn Engine (`pip install unicorn`), and Capstone (`pip install capstone`, with `capstone.dll` discoverable at runtime or via `KESTREL_CAPSTONE_DLL`).
 
 ```powershell
 .\build.ps1
@@ -14,5 +14,5 @@ Requires MSVC (`vcvars64.bat`), Unicorn Engine (`unicorn.lib`), and Capstone 5.0
 
 ```powershell
 $env:KESTREL_FALLBACK = "$PWD\residual_fallback.json"
-.\decrypt_offline.exe --out "out\RobloxPlayerBeta_decrypted.exe" "C:\Users\Jeremy\AppData\Local\Froststrap\Versions\version-c1f9d027352b4852"
+.\decrypt_offline.exe --out "out\RobloxPlayerBeta_decrypted.exe" "$env:LOCALAPPDATA\Froststrap\Versions\version-c1f9d027352b4852"
 ```

@@ -1394,7 +1394,10 @@ def main():
         print('--ack-admitted-increase requires a non-empty reason')
         return 2
     if not ref_path:
-        ref_path = r'C:\Users\Jeremy\Downloads\RobloxPlayerBeta_decrypted c1f9d027352b4852\RobloxPlayerBeta_decrypted.exe'
+        ref_path = os.path.join(
+            os.path.expanduser('~'), 'Downloads',
+            'RobloxPlayerBeta_decrypted c1f9d027352b4852',
+            'RobloxPlayerBeta_decrypted.exe')
     outraw = open(image, 'rb').read()
     refraw = open(ref_path, 'rb').read()
     image_sha = hashlib.sha256(outraw).hexdigest().upper()

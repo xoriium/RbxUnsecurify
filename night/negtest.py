@@ -34,8 +34,10 @@ while i < len(argv):
         RUN = argv[i + 1]
     i += 1
 if not REF:
-    REF = (r'C:\Users\Jeremy\Downloads\RobloxPlayerBeta_decrypted '
-           r'c1f9d027352b4852\RobloxPlayerBeta_decrypted.exe')
+    REF = os.path.join(
+        os.path.expanduser('~'), 'Downloads',
+        'RobloxPlayerBeta_decrypted c1f9d027352b4852',
+        'RobloxPlayerBeta_decrypted.exe')
 
 IMG = os.path.join(RUN, 'image.exe')
 LOG = os.path.join(RUN, 'run.log')

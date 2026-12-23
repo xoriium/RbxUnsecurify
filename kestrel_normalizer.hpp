@@ -36,12 +36,41 @@ struct CapstoneApi {
     const char*(CAPSTONE_API* p_reg_name)(csh, unsigned int) = nullptr;
 
     bool load() {
-        const char* paths[] = {
-            "capstone.dll",
-            "C:\\Users\\Jeremy\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\capstone\\lib\\capstone.dll",
+        std::vector<std::string> candidates;
+        if (const char* env_cs = std::getenv("KESTREL_CAPSTONE_DLL"); env_cs && *env_cs) {
+            candidates.emplace_back(env_cs);
+        }
+        candidates.emplace_back("capstone.dll");
+        {
+            char exe_path[MAX_PATH] = {};
+            if (GetModuleFileNameA(nullptr, exe_path, MAX_PATH) > 0) {
+                fs::path p = fs::path(exe_path).parent_path() / "capstone.dll";
+                candidates.push_back(p.string());
+            }
+        }
+        auto add_python_roots = [&](const char* env_name) {
+            if (const char* base = std::getenv(env_name); base && *base) {
+                fs::path py_root = fs::path(base) / "Programs" / "Python";
+                std::error_code ec;
+                if (fs::exists(py_root, ec)) {
+                    for (const auto& entry : fs::directory_iterator(py_root, ec)) {
+                        fs::path dll_p = entry.path() / "Lib" / "site-packages" / "capstone" / "lib" / "capstone.dll";
+                        if (fs::exists(dll_p, ec)) candidates.push_back(dll_p.string());
+                    }
+                }
+                fs::path sp_dll = fs::path(base) / "Python";
+                if (fs::exists(sp_dll, ec)) {
+                    for (const auto& entry : fs::directory_iterator(sp_dll, ec)) {
+                        fs::path dll_p = entry.path() / "site-packages" / "capstone" / "lib" / "capstone.dll";
+                        if (fs::exists(dll_p, ec)) candidates.push_back(dll_p.string());
+                    }
+                }
+            }
         };
-        for (const char* p : paths) {
-            dll = LoadLibraryA(p);
+        add_python_roots("LOCALAPPDATA");
+        add_python_roots("APPDATA");
+        for (const auto& p : candidates) {
+            dll = LoadLibraryA(p.c_str());
             if (dll) break;
         }
         if (!dll) return false;
